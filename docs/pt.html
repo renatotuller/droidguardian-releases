@@ -5,10 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="light" />
     <meta name="theme-color" content="#f4f6fc" />
-    <meta name="description" content="O DroidGuardian analisa um celular Android pelo computador, via cabo USB, e aponta indícios de risco em aplicativos, permissões e configurações. O Companion, no aparelho, é opcional. A análise permanece neste computador, sem root, e não substitui um antivírus." />
+    <meta name="description" content="O DroidGuardian analisa um celular Android pelo computador, por meio do cabo USB, e aponta indícios de risco em aplicativos, permissões e configurações. O risco, aqui, é o de um aplicativo ou de uma configuração do sistema expor dados, acompanhar o uso do aparelho ou enfraquecer a proteção do Android. Um indício merece revisão e não prova que o aparelho foi comprometido. O Companion, no celular, é opcional. A análise permanece neste computador, sem root, e não substitui um antivírus." />
     <title>DroidGuardian — diagnóstico Android no Windows</title>
     <link rel="icon" href="media/favicon.ico" />
-    <link rel="stylesheet" href="site.css?v=20261224b" />
+    <link rel="stylesheet" href="site.css?v=20261224d" />
   </head>
   <body>
     <header class="topbar">
@@ -31,12 +31,11 @@
         <div>
           <p class="kicker">Diagnóstico Android</p>
           <h1>DroidGuardian</h1>
-          <p class="lead">O DroidGuardian analisa um celular Android pelo computador, via cabo USB, e aponta indícios de risco em aplicativos, permissões e configurações. O Companion, no aparelho, é opcional. A análise permanece neste computador, sem root, e não substitui um antivírus.</p>
+          <p class="lead">O DroidGuardian analisa um celular Android pelo computador, por meio do cabo USB, e aponta indícios de risco em aplicativos, permissões e configurações. Aqui, o risco é o de um aplicativo ou de uma configuração do sistema expor dados, acompanhar o uso do aparelho ou enfraquecer a proteção do Android. Um indício merece revisão e não prova que o aparelho foi comprometido. O Companion, no celular, é opcional. A análise permanece neste computador, sem root, e não substitui um antivírus.</p>
           <div class="cta-row" data-setup-cta>
             <a class="cta cta-primary" data-setup-link data-fallback-version="0.4.14" data-fallback-setup="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.14/DroidGuardian-0.4.14-setup.exe" href="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.14/DroidGuardian-0.4.14-setup.exe">Baixar instalador do Windows</a>
             <p class="cta-version" data-setup-version>Versão: 0.4.14</p>
           </div>
-          <p class="note">Dado indisponível não significa que o aparelho esteja seguro. Use só em aparelhos seus ou com autorização do dono.</p>
         </div>
         <div class="hero-art">
           <img src="media/mascote.png?v=20261224b" alt="" />
@@ -45,7 +44,7 @@
 
       <section class="section" id="telas">
         <div class="section-head">
-          <h2>Interfaces Android e Windows - Trabalhando juntas.</h2>
+          <h2>Interfaces do Android e do Windows trabalhando juntas</h2>
         </div>
         <div class="gallery" data-gallery>
           <div class="gallery-stage">
@@ -102,13 +101,13 @@
       <section class="section">
         <div class="section-head">
           <h2>O que você precisa</h2>
-          <p class="section-lead">O programa principal roda no Windows. O celular se conecta pela depuração USB. O Companion é opcional.</p>
+          <p class="section-lead">O programa principal roda no Windows. O celular se conecta pelo cabo, com a depuração USB ligada. O Companion é opcional.</p>
         </div>
         <dl class="compat">
           <dt>Computador</dt>
-          <dd>Windows, com o instalador DroidGuardian.</dd>
+          <dd>Windows, com o instalador do DroidGuardian.</dd>
           <dt>Celular</dt>
-          <dd>Android com modo desenvolvedor e depuração USB para a análise completa. O Companion exige Android 8 ou superior.</dd>
+          <dd>Android, com modo desenvolvedor e depuração USB, para a análise completa. O Companion exige Android 8 ou superior.</dd>
           <dt>Cabo</dt>
           <dd>A análise completa é feita pelo cabo USB, depois que você autoriza este computador no celular.</dd>
           <dt>Rede</dt>
@@ -127,7 +126,7 @@
         </div>
         <section class="panel">
           <p>O Android não deixa um computador comum ler, pelo cabo, a lista de aplicativos, as permissões, os processos e as configurações sensíveis do celular. Um cabo comum basta para carregar o aparelho ou copiar fotos, mas não para essa análise.</p>
-          <p>Essa leitura usa a depuração USB, opção que fica no modo desenvolvedor. Sem ativar o modo desenvolvedor, o menu da depuração USB não aparece.</p>
+          <p>Essa leitura usa a depuração USB, uma opção que fica no modo desenvolvedor. Sem ativar o modo desenvolvedor, o menu da depuração USB não aparece.</p>
           <p>No cabo, o celular mostra um aviso e pede que você autorize este computador. O DroidGuardian só lê o aparelho depois dessa autorização. O programa não usa root, não desbloqueia o bootloader e não desliga a proteção do Android. Depois da análise, você pode desligar a depuração USB.</p>
           <p>A transferência de arquivos é outra função. Ela usa a rede Wi-Fi e não depende da depuração USB.</p>
         </section>
@@ -141,23 +140,23 @@
         <div class="explain">
           <section class="panel">
             <h3>Direto entre os aparelhos</h3>
-            <p>A cópia acontece só entre os dois aparelhos pareados. O conteúdo não passa por um serviço do DroidGuardian e não é enviado para a internet.</p>
+            <p>A cópia acontece só entre os dois aparelhos pareados. O conteúdo não passa por um serviço do DroidGuardian e não é enviado pela internet.</p>
             <ul>
               <li>A transferência de arquivos começa desligada. Os dois aparelhos precisam ligá-la.</li>
-              <li>O anúncio na rede leva o nome do aparelho, sem código, senha nem lista de arquivos</li>
-              <li>Sem pareamento, nada é gravado</li>
+              <li>O anúncio na rede leva o nome do aparelho, sem código, senha nem lista de arquivos.</li>
+              <li>Sem pareamento, nada é gravado.</li>
             </ul>
           </section>
           <section class="panel">
             <h3>Pareamento e canal cifrado</h3>
             <p>Na primeira vez, as duas telas mostram o mesmo código. A pessoa confere esse código. Ele não viaja pela rede. Um terceiro no meio da conexão faria as duas telas mostrarem códigos diferentes.</p>
             <ul>
-              <li>Depois do pareamento, o conteúdo segue cifrado de ponta a ponta</li>
-              <li>No uso comum, quem recebe aceita cada envio</li>
-              <li>Prazo ou senha ligados por quem recebe podem dispensar esse aceite; fora dessas regras, o arquivo só entra depois do aceite</li>
-              <li>O instalador e o programa sempre perguntam antes de gravar</li>
-              <li>O arquivo só recebe o nome final depois que a conferência de integridade conclui</li>
-              <li>O histórico guarda nomes e resultado, nunca o conteúdo</li>
+              <li>Depois do pareamento, o conteúdo segue cifrado de ponta a ponta.</li>
+              <li>No uso comum, quem recebe aceita cada envio.</li>
+              <li>Prazo ou senha, ligados por quem recebe, podem dispensar esse aceite. Fora dessas regras, o arquivo só entra depois do aceite.</li>
+              <li>O instalador e o programa sempre perguntam antes de gravar.</li>
+              <li>O arquivo só recebe o nome final depois que a conferência de integridade termina.</li>
+              <li>O histórico guarda nomes e resultado, nunca o conteúdo.</li>
             </ul>
           </section>
         </div>
@@ -174,11 +173,11 @@
           <div class="feature-shot"><img src="screenshots/win-01-conexao.png" alt="Conectar e analisar" /></div>
           <div class="feature-copy">
             <h3>Conectar e analisar</h3>
-            <p>Ligue o celular pelo cabo, autorize a depuração USB e escolha o que examinar.</p>
+            <p>Conecte o celular pelo cabo, autorize este computador e escolha o que examinar.</p>
             <ul>
-              <li>Lista de aparelhos e estado da autorização</li>
-              <li>Companion opcional, instalado só com a sua confirmação</li>
-              <li>Módulos de análise que você marca antes de começar</li>
+              <li>Lista de aparelhos e estado da autorização.</li>
+              <li>Companion opcional, instalado só com a sua confirmação.</li>
+              <li>Módulos de análise que você marca antes de começar.</li>
             </ul>
           </div>
         </article>
@@ -188,9 +187,9 @@
             <h3>Resultados e relatório</h3>
             <p>O resultado agrupa indícios por nível e deixa claro o que a leitura não conseguiu obter.</p>
             <ul>
-              <li>Aplicativos, permissões, origem e configurações sensíveis</li>
-              <li>Exportação em HTML e PDF</li>
-              <li>Dado indisponível aparece como indisponível</li>
+              <li>Aplicativos, permissões, origem e configurações sensíveis.</li>
+              <li>Exportação em HTML e PDF.</li>
+              <li>Dado indisponível aparece como indisponível e não significa que o aparelho esteja seguro.</li>
             </ul>
           </div>
         </article>
@@ -200,9 +199,9 @@
             <h3>Processos e aparelho</h3>
             <p>Enquanto o celular está autorizado no cabo, o programa mostra processos, memória e o que está em execução.</p>
             <ul>
-              <li>Memória, CPU e lista de processos</li>
-              <li>Parar um aplicativo de terceiros só depois da confirmação</li>
-              <li>Ajustes do celular e análises anteriores</li>
+              <li>Memória, CPU e lista de processos.</li>
+              <li>Parar um aplicativo de terceiros só depois da confirmação.</li>
+              <li>Ajustes do celular e análises anteriores.</li>
             </ul>
           </div>
         </article>
@@ -212,10 +211,10 @@
             <h3>Rede e transferência de arquivos</h3>
             <p>A página Rede compara o Wi-Fi do computador com o do celular. A transferência de arquivos é uma função à parte: os arquivos vão direto de um aparelho para o outro, cifrados de ponta a ponta, sem servidor, nuvem nem intermediário.</p>
             <ul>
-              <li>Mesma rede, endereços e portas abertas no celular</li>
-              <li>Pareamento com código conferido nas duas telas</li>
-              <li>Aceite de quem recebe, ou prazo e senha ligados por quem recebe</li>
-              <li>Pasta com subpastas e envio da mesma leva para vários aparelhos</li>
+              <li>Mesma rede, endereços e portas abertas no celular.</li>
+              <li>Pareamento com código conferido nas duas telas.</li>
+              <li>Aceite de quem recebe, ou prazo e senha ligados por quem recebe.</li>
+              <li>Pasta com subpastas e envio da mesma leva para vários aparelhos.</li>
             </ul>
           </div>
         </article>
@@ -225,9 +224,9 @@
             <h3>Companion no celular</h3>
             <p>O aplicativo do celular mostra o andamento, faz a varredura que o Android permite a um aplicativo comum e pode registrar eventos se você ativar esse registro.</p>
             <ul>
-              <li>Instalação só pela tela Conectar celular, com confirmação</li>
-              <li>Não lê mensagens, tela, credenciais nem o que é digitado</li>
-              <li>Tema claro, escuro ou automático</li>
+              <li>Instalação só pela tela Conectar celular, com confirmação.</li>
+              <li>Não lê mensagens, tela, credenciais nem o que é digitado.</li>
+              <li>Tema claro, escuro ou automático.</li>
             </ul>
           </div>
         </article>
@@ -237,9 +236,9 @@
             <h3>Ajuda e idiomas</h3>
             <p>A ajuda e o manual ficam dentro do programa. O idioma pode ser escolhido no Windows e no Companion.</p>
             <ul>
-              <li>Busca na ajuda e manual passo a passo</li>
-              <li>Cinco idiomas</li>
-              <li>Tema claro ou escuro no computador</li>
+              <li>Busca na ajuda e o manual passo a passo.</li>
+              <li>Cinco idiomas.</li>
+              <li>Tema claro ou escuro no computador.</li>
             </ul>
           </div>
         </article>
@@ -255,38 +254,38 @@
         <section class="panel">
           <h3>Análise no computador</h3>
           <ul>
-              <li>Lista aplicativos, permissões, origem da instalação e configurações sensíveis</li>
-              <li>Examina APKs e compara hashes com uma base local de indicadores</li>
-              <li>Mostra processos, memória e conexões enquanto o celular está autorizado no cabo</li>
-              <li>Exporta relatório HTML e PDF; os dados ficam neste computador</li>
+              <li>Lista aplicativos, permissões, origem da instalação e configurações sensíveis.</li>
+              <li>Examina APKs e compara hashes com uma base local de indicadores.</li>
+              <li>Mostra processos, memória e conexões enquanto o celular está autorizado no cabo.</li>
+              <li>Exporta relatório HTML e PDF. Os dados ficam neste computador.</li>
           </ul>
         </section>
         <section class="panel">
           <h3>Rede e arquivos</h3>
           <ul>
-              <li>Compara se o computador e o celular estão na mesma rede Wi-Fi</li>
-              <li>Mostra endereços e portas abertas; dado indisponível não confirma segurança</li>
-              <li>Transfere arquivos direto entre aparelhos pareados, sem servidor, nuvem nem intermediário</li>
-              <li>Canal cifrado de ponta a ponta, com aceite da leva</li>
-              <li>Histórico da transferência de arquivos, sem guardar o conteúdo dos arquivos</li>
+              <li>Compara o Wi-Fi do computador com o do celular.</li>
+              <li>Mostra endereços e portas abertas. Dado indisponível não confirma que o aparelho esteja seguro.</li>
+              <li>Transfere arquivos direto entre aparelhos pareados, sem servidor, nuvem nem intermediário.</li>
+              <li>Canal cifrado de ponta a ponta, com aceite da leva.</li>
+              <li>Histórico da transferência de arquivos, sem guardar o conteúdo dos arquivos.</li>
           </ul>
         </section>
         <section class="panel">
           <h3>Companion</h3>
           <ul>
-              <li>Acompanha o andamento da análise feita pelo computador</li>
-              <li>Varredura local com as APIs públicas do Android</li>
-              <li>Registro local de eventos, só se você ativar</li>
-              <li>Arquivos, relatório resumido e ajustes de idioma e aparência</li>
+              <li>Acompanha o andamento da análise feita pelo computador.</li>
+              <li>Varredura local com as APIs públicas do Android.</li>
+              <li>Registro local de eventos, só se você ativar.</li>
+              <li>Arquivos, relatório resumido e ajustes de idioma e aparência.</li>
           </ul>
         </section>
         <section class="panel">
           <h3>Uso diário</h3>
           <ul>
-              <li>Ajuda com busca e manual</li>
-              <li>Cinco idiomas</li>
-              <li>Instalador do Windows com atalhos e desinstalação</li>
-              <li>Atualização pelo site e pela página de versões</li>
+              <li>Ajuda com busca e manual.</li>
+              <li>Cinco idiomas.</li>
+              <li>Instalador do Windows com atalhos e desinstalação.</li>
+              <li>Atualização pelo site e pela página de versões.</li>
           </ul>
         </section>
         </div>
@@ -326,7 +325,7 @@
         <div class="section-head">
           <h2>Privacidade</h2>
         </div>
-        <section class="panel"><p>A análise permanece neste computador. Ao abrir, o programa baixa a lista pública de indicadores e não envia dados do aparelho. A transferência de arquivos usa só a rede local: os arquivos vão direto entre aparelhos pareados, cifrados de ponta a ponta, sem servidor, nuvem nem intermediário. Sem pareamento, nada é gravado. O arquivo só entra depois do aceite da leva, em canal cifrado, salvo quando quem recebe ligou prazo ou senha que dispensam esse aceite. O instalador e o programa sempre perguntam antes de gravar.</p></section>
+        <section class="panel"><p>A análise permanece neste computador. Ao abrir o programa, ele baixa a lista pública de indicadores e não envia dados do aparelho. A transferência de arquivos usa só a rede local: os arquivos vão direto entre aparelhos pareados, cifrados de ponta a ponta, sem servidor, nuvem nem intermediário. Sem pareamento, nada é gravado. O arquivo só entra depois do aceite da leva, em canal cifrado, salvo quando quem recebe ligou prazo ou senha que dispensam esse aceite. O instalador e o programa sempre perguntam antes de gravar.</p></section>
       </section>
 
       <section class="section">

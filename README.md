@@ -4,7 +4,7 @@
 
 Site: https://renatotuller.github.io/droidguardian-releases/
 
-DroidGuardian inspects an Android phone from the computer over a USB cable and points to risk indications in apps, permissions, and settings. An optional app, Companion, can be installed on the phone. The analysis is read-only, does not use root, and does not replace antivirus software. Unavailable data does not mean the phone is safe.
+DroidGuardian inspects an Android phone from the computer over a USB cable and points to risk indications in apps, permissions, and settings. Here, risk means that an app or a system setting exposes data, tracks how the phone is used, or weakens Android's protection. An indication deserves review and does not prove that the phone was compromised. Companion, on the phone, is optional. The analysis is read-only, stays on this computer, does not use root, and does not replace antivirus software. Unavailable data does not mean the phone is safe.
 
 > This repository contains **only the Windows installer** and usage notes.
 > It does **not** include the program source code.

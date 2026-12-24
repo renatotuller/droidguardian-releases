@@ -4,7 +4,7 @@
 
 Site: https://renatotuller.github.io/droidguardian-releases/
 
-O DroidGuardian analisa um celular Android pelo computador, via cabo USB, e aponta indícios de risco em aplicativos, permissões e configurações. O Companion, no aparelho, é opcional. A análise é somente leitura, sem root, e não substitui um antivírus. Dado indisponível não significa que o aparelho esteja seguro.
+O DroidGuardian analisa um celular Android pelo computador, por meio do cabo USB, e aponta indícios de risco em aplicativos, permissões e configurações. Aqui, o risco é o de um aplicativo ou de uma configuração do sistema expor dados, acompanhar o uso do aparelho ou enfraquecer a proteção do Android. Um indício merece revisão e não prova que o aparelho foi comprometido. O Companion, no celular, é opcional. A análise é somente leitura, permanece neste computador, sem root, e não substitui um antivírus. Dado indisponível não significa que o aparelho esteja seguro.
 
 > Este repositório contém **apenas o instalador do Windows** e a documentação de uso.
 > **Não** inclui o código-fonte do programa.
@@ -47,11 +47,11 @@ As capturas do site mostram o programa no Windows e o Companion no Android. O no
 
 ## Por que a depuração USB
 
-O Android não deixa um computador comum ler, pelo cabo, a lista de aplicativos, as permissões, os processos e as configurações do celular. Essa leitura usa a depuração USB, que fica nas opções do desenvolvedor. Por isso o modo desenvolvedor precisa ser ativado. O celular pede que você autorize este computador. O programa não usa root. Depois da análise, você pode desligar a depuração USB. A transferência de arquivos usa a rede Wi-Fi e não depende da depuração USB.
+O Android não deixa um computador comum ler, pelo cabo, a lista de aplicativos, as permissões, os processos e as configurações do celular. Essa leitura usa a depuração USB, uma opção que fica no modo desenvolvedor. Sem ativar o modo desenvolvedor, o menu da depuração USB não aparece. O celular pede que você autorize este computador. O programa não usa root. Depois da análise, você pode desligar a depuração USB. A transferência de arquivos usa a rede Wi-Fi e não depende da depuração USB.
 
 ## Transferência de arquivos entre aparelhos, cifrada de ponta a ponta
 
-Os arquivos saem de um aparelho e chegam ao outro na mesma rede, sem passar por nuvem, servidor nem outro intermediário. Na primeira vez, as duas telas mostram o mesmo código, conferido pela pessoa e sem viajar pela rede. Depois do pareamento, o conteúdo segue cifrado só entre esses aparelhos. Sem pareamento, nada é gravado. No uso comum, quem recebe aceita cada envio. Prazo ou senha ligados por quem recebe podem dispensar esse aceite; fora dessas regras, o arquivo só entra depois do aceite. O instalador e o programa sempre perguntam antes de gravar.
+Os arquivos saem de um aparelho e chegam ao outro na mesma rede, sem passar por nuvem, servidor nem outro intermediário. Na primeira vez, as duas telas mostram o mesmo código. A pessoa confere esse código. Ele não viaja pela rede. Depois do pareamento, o conteúdo segue cifrado só entre esses aparelhos. Sem pareamento, nada é gravado. No uso comum, quem recebe aceita cada envio. Prazo ou senha, ligados por quem recebe, podem dispensar esse aceite. Fora dessas regras, o arquivo só entra depois do aceite. O instalador e o programa sempre perguntam antes de gravar.
 
 ## O que o programa não faz
 
