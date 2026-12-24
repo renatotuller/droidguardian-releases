@@ -217,12 +217,6 @@ a:hover { text-decoration: underline; }
   font-size: 0.95rem;
 }
 
-#telas {
-  width: min(1360px, calc(100vw - 24px));
-  margin-left: 50%;
-  transform: translateX(-50%);
-}
-
 .gallery {
   border: 1px solid var(--line);
   border-radius: 24px;
@@ -251,12 +245,12 @@ a:hover { text-decoration: underline; }
 }
 
 .gallery-pc .gallery-stage {
-  --shot-w: calc(min(1360px, 100vw - 24px) - 42px);
-  --stage-h: min(
-    calc(var(--shot-w) * 1078 / 1920 + 36px),
-    calc(100vh - var(--header) - 142px)
-  );
-  height: var(--stage-h);
+  height: auto;
+}
+
+.gallery-pc .gallery-slide.is-active {
+  position: relative;
+  inset: auto;
 }
 
 .gallery-phone .gallery-stage {
@@ -289,7 +283,7 @@ a:hover { text-decoration: underline; }
 }
 
 .frame-window {
-  width: min(100%, calc((var(--stage-h) - 36px) * 1920 / 1078 + 16px));
+  width: 100%;
   border-radius: 14px;
   padding: 8px 8px 10px;
 }
@@ -542,16 +536,7 @@ h3 { font-size: 1.06rem; }
   .feature.reverse .feature-shot,
   .feature.reverse .feature-copy { order: initial; }
   .topbar-inner { flex-direction: column; align-items: flex-start; padding: 4px 0; }
-  #telas { width: auto; margin-left: 0; transform: none; }
   .gallery-phone { width: 100%; }
-  .gallery-pc .gallery-stage {
-    --shot-w: calc(100vw - 48px);
-    --stage-h: min(
-      calc(var(--shot-w) * 1078 / 1920 + 36px),
-      calc(100vh - 220px)
-    );
-    height: var(--stage-h);
-  }
   .gallery-phone .gallery-stage {
     --stage-h: min(640px, calc(100vh - 220px));
     height: var(--stage-h);
