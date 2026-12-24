@@ -8,7 +8,7 @@
     <meta name="description" content="DroidGuardian analyse un téléphone Android depuis l'ordinateur, par câble USB, et signale des indices de risque dans les applications, les autorisations et les réglages. Ici, le risque est qu'une application ou un réglage du système expose des données, suive l'utilisation de l'appareil ou affaiblisse la protection d'Android. Un indice mérite un examen et ne prouve pas que l'appareil a été compromis. Le Companion, sur le téléphone, est facultatif. L'analyse reste sur cet ordinateur, sans root, et ne remplace pas un antivirus." />
     <title>DroidGuardian — diagnostic Android sous Windows</title>
     <link rel="icon" href="media/favicon.ico" />
-    <link rel="stylesheet" href="site.css?v=20261224j" />
+    <link rel="stylesheet" href="site.css?v=20261224k" />
   </head>
   <body>
     <header class="topbar">
@@ -46,7 +46,8 @@
         <div class="section-head">
           <h2>Interfaces Android et Windows qui travaillent ensemble.</h2>
         </div>
-        <div class="gallery" data-gallery>
+        <div class="gallery gallery-pc" data-gallery>
+          <h3 class="gallery-title">Écrans Windows</h3>
           <div class="gallery-stage">
           <figure class="gallery-slide" data-caption="Windows · Connecter le téléphone">
             <div class="frame-window"><img src="screenshots/win-01-conexao.png" alt="Windows · Connecter le téléphone" /></div>
@@ -72,6 +73,18 @@
           <figure class="gallery-slide" data-caption="Windows · Paramètres">
             <div class="frame-window"><img src="screenshots/win-08-configuracoes.png" alt="Windows · Paramètres" /></div>
           </figure>
+          </div>
+          <p class="gallery-caption" data-gallery-caption></p>
+          <div class="gallery-controls">
+            <button class="gallery-nav" type="button" data-gallery-prev aria-label="Écran précédent de Windows">‹</button>
+            <div class="gallery-dots" data-gallery-dots></div>
+            <button class="gallery-nav" type="button" data-gallery-next aria-label="Écran suivant de Windows">›</button>
+          </div>
+          <p class="gallery-hint">Change d'écran automatiquement toutes les quelques secondes</p>
+        </div>
+        <div class="gallery gallery-phone" data-gallery>
+          <h3 class="gallery-title">Écrans Android</h3>
+          <div class="gallery-stage">
           <figure class="gallery-slide" data-caption="Android · Accueil">
             <div class="frame-phone"><img src="screenshots/and-01-inicio.png" alt="Android · Accueil" /></div>
           </figure>
@@ -90,9 +103,9 @@
           </div>
           <p class="gallery-caption" data-gallery-caption></p>
           <div class="gallery-controls">
-            <button class="gallery-nav" type="button" data-gallery-prev aria-label="Écran précédent">‹</button>
+            <button class="gallery-nav" type="button" data-gallery-prev aria-label="Écran précédent d'Android">‹</button>
             <div class="gallery-dots" data-gallery-dots></div>
-            <button class="gallery-nav" type="button" data-gallery-next aria-label="Écran suivant">›</button>
+            <button class="gallery-nav" type="button" data-gallery-next aria-label="Écran suivant d'Android">›</button>
           </div>
           <p class="gallery-hint">Change d'écran automatiquement toutes les quelques secondes</p>
         </div>
@@ -344,7 +357,7 @@
 
       <footer class="footer">Contact : renatotuller@gmail.com · Site : renatotuller.com</footer>
     </main>
-    <script src="gallery.js"></script>
+    <script src="gallery.js?v=20261224k"></script>
     <script src="version.js"></script>
   </body>
 </html>

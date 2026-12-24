@@ -8,7 +8,7 @@
     <meta name="description" content="DroidGuardian inspects an Android phone from the computer over a USB cable and points to risk indications in apps, permissions, and settings. Here, risk means that an app or a system setting exposes data, tracks how the phone is used, or weakens Android’s protection. An indication deserves review and does not prove that the phone was compromised. Companion, on the phone, is optional. The analysis stays on this computer, does not use root, and does not replace antivirus software." />
     <title>DroidGuardian — Android diagnostics on Windows</title>
     <link rel="icon" href="media/favicon.ico" />
-    <link rel="stylesheet" href="site.css?v=20261224j" />
+    <link rel="stylesheet" href="site.css?v=20261224k" />
   </head>
   <body>
     <header class="topbar">
@@ -46,7 +46,8 @@
         <div class="section-head">
           <h2>Android and Windows interfaces - Working together.</h2>
         </div>
-        <div class="gallery" data-gallery>
+        <div class="gallery gallery-pc" data-gallery>
+          <h3 class="gallery-title">Windows screens</h3>
           <div class="gallery-stage">
           <figure class="gallery-slide" data-caption="Windows · Connect phone">
             <div class="frame-window"><img src="screenshots/win-01-conexao.png" alt="Windows · Connect phone" /></div>
@@ -72,6 +73,18 @@
           <figure class="gallery-slide" data-caption="Windows · Settings">
             <div class="frame-window"><img src="screenshots/win-08-configuracoes.png" alt="Windows · Settings" /></div>
           </figure>
+          </div>
+          <p class="gallery-caption" data-gallery-caption></p>
+          <div class="gallery-controls">
+            <button class="gallery-nav" type="button" data-gallery-prev aria-label="Previous Windows screen">‹</button>
+            <div class="gallery-dots" data-gallery-dots></div>
+            <button class="gallery-nav" type="button" data-gallery-next aria-label="Next Windows screen">›</button>
+          </div>
+          <p class="gallery-hint">Changes automatically every few seconds</p>
+        </div>
+        <div class="gallery gallery-phone" data-gallery>
+          <h3 class="gallery-title">Android screens</h3>
+          <div class="gallery-stage">
           <figure class="gallery-slide" data-caption="Android · Home">
             <div class="frame-phone"><img src="screenshots/and-01-inicio.png" alt="Android · Home" /></div>
           </figure>
@@ -90,9 +103,9 @@
           </div>
           <p class="gallery-caption" data-gallery-caption></p>
           <div class="gallery-controls">
-            <button class="gallery-nav" type="button" data-gallery-prev aria-label="Previous screen">‹</button>
+            <button class="gallery-nav" type="button" data-gallery-prev aria-label="Previous Android screen">‹</button>
             <div class="gallery-dots" data-gallery-dots></div>
-            <button class="gallery-nav" type="button" data-gallery-next aria-label="Next screen">›</button>
+            <button class="gallery-nav" type="button" data-gallery-next aria-label="Next Android screen">›</button>
           </div>
           <p class="gallery-hint">Changes automatically every few seconds</p>
         </div>
@@ -344,7 +357,7 @@
 
       <footer class="footer">Contact: renatotuller@gmail.com · Site: renatotuller.com</footer>
     </main>
-    <script src="gallery.js"></script>
+    <script src="gallery.js?v=20261224k"></script>
     <script src="version.js"></script>
   </body>
 </html>

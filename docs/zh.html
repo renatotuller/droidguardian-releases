@@ -8,7 +8,7 @@
     <meta name="description" content="DroidGuardian 通过 USB 线从计算机检查 Android 手机，并指出应用、权限和设置中的风险迹象。这里所说的风险，是指应用或系统设置使数据暴露、跟踪手机的使用情况，或削弱 Android 的防护。迹象值得复核，并不能证明手机已被入侵。手机上的 Companion 为可选。分析保留在这台计算机上，不使用 root，也不能替代杀毒软件。" />
     <title>DroidGuardian — 在 Windows 上检查 Android</title>
     <link rel="icon" href="media/favicon.ico" />
-    <link rel="stylesheet" href="site.css?v=20261224j" />
+    <link rel="stylesheet" href="site.css?v=20261224k" />
   </head>
   <body>
     <header class="topbar">
@@ -46,7 +46,8 @@
         <div class="section-head">
           <h2>Android 与 Windows 界面一起工作。</h2>
         </div>
-        <div class="gallery" data-gallery>
+        <div class="gallery gallery-pc" data-gallery>
+          <h3 class="gallery-title">Windows 界面</h3>
           <div class="gallery-stage">
           <figure class="gallery-slide" data-caption="Windows · 连接手机">
             <div class="frame-window"><img src="screenshots/win-01-conexao.png" alt="Windows · 连接手机" /></div>
@@ -72,6 +73,18 @@
           <figure class="gallery-slide" data-caption="Windows · 设置">
             <div class="frame-window"><img src="screenshots/win-08-configuracoes.png" alt="Windows · 设置" /></div>
           </figure>
+          </div>
+          <p class="gallery-caption" data-gallery-caption></p>
+          <div class="gallery-controls">
+            <button class="gallery-nav" type="button" data-gallery-prev aria-label="上一个 Windows 界面">‹</button>
+            <div class="gallery-dots" data-gallery-dots></div>
+            <button class="gallery-nav" type="button" data-gallery-next aria-label="下一个 Windows 界面">›</button>
+          </div>
+          <p class="gallery-hint">每隔几秒自动切换</p>
+        </div>
+        <div class="gallery gallery-phone" data-gallery>
+          <h3 class="gallery-title">Android 界面</h3>
+          <div class="gallery-stage">
           <figure class="gallery-slide" data-caption="Android · 首页">
             <div class="frame-phone"><img src="screenshots/and-01-inicio.png" alt="Android · 首页" /></div>
           </figure>
@@ -90,9 +103,9 @@
           </div>
           <p class="gallery-caption" data-gallery-caption></p>
           <div class="gallery-controls">
-            <button class="gallery-nav" type="button" data-gallery-prev aria-label="上一屏">‹</button>
+            <button class="gallery-nav" type="button" data-gallery-prev aria-label="上一个 Android 界面">‹</button>
             <div class="gallery-dots" data-gallery-dots></div>
-            <button class="gallery-nav" type="button" data-gallery-next aria-label="下一屏">›</button>
+            <button class="gallery-nav" type="button" data-gallery-next aria-label="下一个 Android 界面">›</button>
           </div>
           <p class="gallery-hint">每隔几秒自动切换</p>
         </div>
@@ -344,7 +357,7 @@
 
       <footer class="footer">联系：renatotuller@gmail.com · 网站：renatotuller.com</footer>
     </main>
-    <script src="gallery.js"></script>
+    <script src="gallery.js?v=20261224k"></script>
     <script src="version.js"></script>
   </body>
 </html>
