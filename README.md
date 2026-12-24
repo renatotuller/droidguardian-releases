@@ -41,7 +41,7 @@ The site screenshots show the Windows program and the Android Companion. Network
 - Lists apps, permissions, install source, and sensitive settings.
 - Inspects APKs on the computer and compares hashes with a local indicator list.
 - Shows processes, memory, and connections while the phone is authorized on the cable.
-- On the Network page, compares the computer and phone Wi-Fi. Unavailable data does not confirm that the networks are the same or that the device is safe.
+- On the Network page, compares Wi-Fi on the computer with Wi-Fi on the phone. Unavailable data does not confirm that the networks are the same or that the device is safe.
 - Exports HTML and PDF reports. Analysis data stays on this computer.
 - Exchanges files directly with other devices that use DroidGuardian on the same Wi-Fi network, with no server, cloud, or intermediary. The copy travels encrypted end to end, after pairing and acceptance of the batch.
 
@@ -49,7 +49,7 @@ The site screenshots show the Windows program and the Android Companion. Network
 
 Android does not let an ordinary computer read, over the cable, the list of apps, permissions, processes, and settings on the phone. That reading uses USB debugging, which sits in Developer options. Developer mode therefore needs to be turned on. The phone asks you to authorize this computer. The program does not use root. After the analysis, USB debugging can be turned off. File transfer uses the Wi-Fi network and does not depend on that mode.
 
-## End-to-end file transfer
+## File transfer between devices, encrypted end to end
 
 Files leave one device and arrive on the other on the same network, without passing through a cloud, a server, or another intermediary. The first time, both screens show the same code, which you compare and which does not travel over the network. After pairing, the content stays encrypted only between those devices. Without pairing, nothing is saved. In ordinary use, the receiver accepts each send. A time window or password turned on by the receiver can waive that acceptance; outside those rules, the file is saved only after acceptance. Installers and programs always ask before the file is saved.
 
