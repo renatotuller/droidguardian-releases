@@ -22,11 +22,11 @@ O DroidGuardian analisa um celular Android pelo computador, por meio do cabo USB
 
 Baixe o instalador mais recente em **[Releases](https://github.com/renatotuller/droidguardian-releases/releases/latest)**.
 
-Versão atual: **0.4.14**.
+Versão atual: **0.4.15**.
 
 ## Instalação
 
-1. Baixe `DroidGuardian-0.4.14-setup.exe`.
+1. Baixe `DroidGuardian-0.4.15-setup.exe`.
 2. Abra o arquivo e conclua a instalação. O programa cria atalhos e registra a desinstalação.
 3. No celular, ative o modo desenvolvedor, ligue a depuração USB e conecte o cabo. Autorize este computador quando o celular pedir.
 4. Em Conectar celular, atualize a lista e selecione o aparelho autorizado.
