@@ -69,4 +69,4 @@ Os arquivos saem de um aparelho e chegam ao outro na mesma rede, sem passar por 
 - Um indício merece revisão. Não é prova de comprometimento.
 
 Contato: [renatotuller@gmail.com](mailto:renatotuller@gmail.com)  
-Site: [renatotuller.com](https://renatotuller.com)
+Site: [renatotuller.com.br](https://renatotuller.com.br)
