@@ -284,7 +284,7 @@ a:hover { text-decoration: underline; }
 
 .frame-window {
   width: 100%;
-  border-radius: 14px;
+  border-radius: 0;
   padding: 8px 8px 10px;
 }
 
@@ -301,7 +301,7 @@ a:hover { text-decoration: underline; }
 
 .frame-phone {
   width: min(360px, 78vw);
-  border-radius: 28px;
+  border-radius: 0;
   padding: 12px 10px;
 }
 
@@ -328,7 +328,7 @@ a:hover { text-decoration: underline; }
   max-height: calc(100% - 30px);
   margin: 0 auto;
   object-fit: contain;
-  border-radius: 10px;
+  border-radius: 0;
   background: #fff;
 }
 
@@ -341,7 +341,7 @@ a:hover { text-decoration: underline; }
 }
 
 .frame-phone img {
-  border-radius: 18px;
+  border-radius: 0;
   max-height: calc(100% - 8px);
 }
 
@@ -436,7 +436,7 @@ a:hover { text-decoration: underline; }
 
 .feature-shot img {
   width: 100%;
-  border-radius: 14px;
+  border-radius: 0;
   border: 1px solid var(--line);
   box-shadow: var(--shadow);
 }
