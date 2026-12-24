@@ -22,11 +22,11 @@ DroidGuardian inspects an Android phone from the computer over a USB cable and p
 
 Download the latest installer from **[Releases](https://github.com/renatotuller/droidguardian-releases/releases/latest)**.
 
-Current version: **0.4.15**.
+Current version: **0.4.16**.
 
 ## Installation
 
-1. Download `DroidGuardian-0.4.15-setup.exe`.
+1. Download `DroidGuardian-0.4.16-setup.exe`.
 2. Open the file and finish the installation. The program creates shortcuts and registers the uninstall entry.
 3. On the phone, turn on Developer mode and USB debugging, then connect the cable. Authorize this computer when the phone asks.
 4. On the Connect phone screen, refresh the list and select the authorized device.
