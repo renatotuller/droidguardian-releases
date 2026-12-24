@@ -108,16 +108,59 @@
           <dt>Ordinateur</dt>
           <dd>Windows, avec l'installateur DroidGuardian.</dd>
           <dt>Téléphone</dt>
-          <dd>Android avec débogage USB pour l'analyse complète. Le Companion exige Android 8 ou une version ultérieure.</dd>
+          <dd>Android avec mode développeur et débogage USB pour l'analyse complète. Le Companion exige Android 8 ou une version ultérieure.</dd>
           <dt>Câble</dt>
-          <dd>L'analyse complète se fait toujours par câble USB.</dd>
+          <dd>L'analyse complète se fait toujours par câble USB, après que vous avez autorisé cet ordinateur sur le téléphone.</dd>
           <dt>Réseau</dt>
-          <dd>Le transfert de fichiers utilise le même réseau Wi-Fi. Il exige un appairage, l'acceptation du lot et un canal chiffré.</dd>
+          <dd>Le transfert va directement d'un appareil à l'autre, sur le même réseau Wi-Fi, sans serveur, cloud ni intermédiaire. Il exige un appairage, l'acceptation du lot et un canal chiffré de bout en bout.</dd>
           <dt>Langues</dt>
           <dd>Português, English, Español, Français et 中文.</dd>
           <dt>Prix</dt>
           <dd>Gratuit pour un usage personnel.</dd>
         </dl>
+      </section>
+
+      <section class="section" id="seguranca">
+        <div class="section-head">
+          <h2>Pourquoi le mode développeur et le débogage USB</h2>
+          <p class="section-lead">L'analyse complète doit lire le téléphone par le câble. Android ne libère cette lecture officielle que lorsque le débogage USB est activé.</p>
+        </div>
+        <section class="panel">
+          <p>Une liaison USB ordinaire sert à charger l'appareil ou à copier des photos. Elle ne permet pas à l'ordinateur de lister les applications installées, les autorisations, les processus, la mémoire et les réglages sensibles.</p>
+          <p>Le débogage USB est l'accès officiel d'Android pour cette lecture. Il se trouve dans les options pour les développeurs. Le mode développeur doit donc être activé : sans lui, le menu du débogage USB n'apparaît pas.</p>
+          <p>Sur le câble, le téléphone affiche un avertissement et vous demande d'autoriser cet ordinateur. DroidGuardian ne lit l'appareil qu'après cette autorisation. Le programme n'utilise pas le root, ne déverrouille pas le bootloader et ne désactive pas la protection d'Android. Après l'analyse, vous pouvez désactiver le débogage USB.</p>
+          <p>Le transfert de fichiers est une autre fonction. Il utilise le réseau Wi-Fi et ne dépend pas du débogage USB.</p>
+        </section>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <h2>Transfert de bout en bout</h2>
+          <p class="section-lead">Les fichiers partent d'un appareil avec DroidGuardian et arrivent sur l'autre, sur le même réseau. Il n'y a ni serveur, ni cloud, ni autre intermédiaire sur le chemin.</p>
+        </div>
+        <div class="explain">
+          <section class="panel">
+            <h3>Directement entre les appareils</h3>
+            <p>La copie se fait seulement entre les deux appareils appairés. Le contenu ne passe pas par un service DroidGuardian et n'est pas envoyé sur internet.</p>
+            <ul>
+              <li>Les deux côtés activent le transfert ; il commence désactivé</li>
+              <li>L'annonce sur le réseau porte le nom de l'appareil, sans code, mot de passe ni liste de fichiers</li>
+              <li>Sans appairage, rien n'est enregistré</li>
+            </ul>
+          </section>
+          <section class="panel">
+            <h3>Appairage et canal chiffré</h3>
+            <p>La première fois, les deux écrans affichent le même code. La personne compare ce code. Il ne circule pas sur le réseau. Un tiers au milieu de la connexion afficherait des codes différents.</p>
+            <ul>
+              <li>Après l'appairage, le contenu circule chiffré de bout en bout</li>
+              <li>Dans l'usage courant, la personne qui reçoit accepte chaque envoi</li>
+              <li>Une durée ou un mot de passe activés par la personne qui reçoit peuvent dispenser de cette acceptation ; hors de ces règles, le fichier n'entre qu'après acceptation</li>
+              <li>Les installateurs et les programmes demandent toujours l'acceptation avant que le fichier soit enregistré</li>
+              <li>Le fichier ne reçoit son nom final qu'après la réussite du contrôle d'intégrité</li>
+              <li>L'historique garde les noms et le résultat, jamais le contenu</li>
+            </ul>
+          </section>
+        </div>
       </section>
 
       <section class="section">
@@ -167,10 +210,11 @@
           <div class="feature-shot"><img src="screenshots/win-04-rede.png" alt="Réseau et transfert" /></div>
           <div class="feature-copy">
             <h3>Réseau et transfert</h3>
-            <p>La page Réseau compare le Wi-Fi de l'ordinateur et du téléphone. Le transfert est une fonction séparée. Il exige un appairage, l'acceptation du lot et un canal chiffré.</p>
+            <p>La page Réseau compare le Wi-Fi de l'ordinateur et du téléphone. Le transfert est une fonction séparée : les fichiers vont directement d'un appareil à l'autre, chiffrés de bout en bout, sans serveur, cloud ni intermédiaire.</p>
             <ul>
               <li>Même réseau, adresses et ports ouverts sur le téléphone</li>
-              <li>Appairage avec un code sur les deux écrans</li>
+              <li>Appairage avec un code comparé sur les deux écrans</li>
+              <li>Acceptation par la personne qui reçoit, ou une durée ou un mot de passe qu'elle a activés</li>
               <li>Dossier avec sous-dossiers et envoi du même lot vers plusieurs appareils</li>
             </ul>
           </div>
@@ -222,7 +266,8 @@
           <ul>
               <li>Vérifie si l'ordinateur et le téléphone sont sur le même réseau Wi-Fi</li>
               <li>Affiche les adresses et les ports ouverts ; une donnée indisponible ne confirme pas la sécurité</li>
-              <li>Transfère des fichiers avec appairage, acceptation du lot et canal chiffré</li>
+              <li>Transfère des fichiers directement entre appareils appairés, sans serveur, cloud ni intermédiaire</li>
+              <li>Canal chiffré de bout en bout, avec acceptation du lot</li>
               <li>Historique des transferts sans le contenu des fichiers</li>
           </ul>
         </section>
@@ -254,7 +299,7 @@
         <ol class="steps">
         <li>Téléchargez l'installateur le plus récent sur cette page ou sur la page des versions.</li>
         <li>Ouvrez le fichier et terminez l'installation. Le programme crée des raccourcis et enregistre la désinstallation.</li>
-        <li>Sur le téléphone, activez le débogage USB et branchez le câble.</li>
+        <li>Sur le téléphone, activez le mode développeur et le débogage USB, puis branchez le câble. Autorisez cet ordinateur lorsque l'appareil le demande.</li>
         <li>Dans Connecter le téléphone, actualisez la liste et sélectionnez l'appareil autorisé.</li>
         <li>Ouvrez Analyser, lancez l'analyse, puis consultez Résultats.</li>
         <li>Le Companion est facultatif. Installez-le, mettez-le à jour ou retirez-le seulement depuis l'écran Connecter le téléphone, avec confirmation.</li>
@@ -281,7 +326,7 @@
         <div class="section-head">
           <h2>Confidentialité</h2>
         </div>
-        <section class="panel"><p>L'analyse reste sur cet ordinateur. À l'ouverture, le programme télécharge la liste publique d'indicateurs et n'envoie pas les données de l'appareil. Sur le réseau local, le fichier n'est enregistré qu'après l'appairage et l'acceptation du lot, par un canal chiffré. Une durée ou un mot de passe activés par la personne qui reçoit dispensent de l'acceptation, mais les installateurs et les programmes continuent de la demander.</p></section>
+        <section class="panel"><p>L'analyse reste sur cet ordinateur. À l'ouverture, le programme télécharge la liste publique d'indicateurs et n'envoie pas les données de l'appareil. Le transfert utilise seulement le réseau local : les fichiers vont de bout en bout, directement entre les appareils appairés, sans serveur, cloud ni intermédiaire. Sans appairage, rien n'est enregistré. Le fichier n'entre qu'après l'acceptation du lot, par un canal chiffré, sauf si la personne qui reçoit a activé une durée ou un mot de passe qui dispensent de cette acceptation. Les installateurs et les programmes demandent toujours l'acceptation avant que le fichier soit enregistré.</p></section>
       </section>
 
       <section class="section">

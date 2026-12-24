@@ -108,16 +108,59 @@
           <dt>Computador</dt>
           <dd>Windows, com o instalador DroidGuardian.</dd>
           <dt>Celular</dt>
-          <dd>Android com depuração USB para a análise completa. O Companion exige Android 8 ou superior.</dd>
+          <dd>Android com modo desenvolvedor e depuração USB para a análise completa. O Companion exige Android 8 ou superior.</dd>
           <dt>Cabo</dt>
-          <dd>A análise completa continua pelo cabo USB.</dd>
+          <dd>A análise completa é feita pelo cabo USB, depois que você autoriza este computador no celular.</dd>
           <dt>Rede</dt>
-          <dd>A transferência de arquivos usa a mesma rede Wi-Fi. Exige pareamento, aceite da leva e canal cifrado.</dd>
+          <dd>A transferência vai direto de um aparelho para o outro, na mesma rede Wi-Fi, sem servidor, nuvem nem intermediário. Exige pareamento, aceite da leva e canal cifrado de ponta a ponta.</dd>
           <dt>Idiomas</dt>
           <dd>Português, English, Español, Français e 中文.</dd>
           <dt>Preço</dt>
           <dd>Gratuito para uso pessoal.</dd>
         </dl>
+      </section>
+
+      <section class="section" id="seguranca">
+        <div class="section-head">
+          <h2>Por que o modo desenvolvedor e a depuração USB</h2>
+          <p class="section-lead">A análise completa exige ler o celular pelo cabo. O Android só libera essa leitura com a depuração USB ligada.</p>
+        </div>
+        <section class="panel">
+          <p>O Android não deixa um computador comum ler, pelo cabo, a lista de aplicativos, as permissões, os processos e as configurações sensíveis do celular. Um cabo comum basta para carregar o aparelho ou copiar fotos, mas não para essa análise.</p>
+          <p>Essa leitura usa a depuração USB, opção que fica no modo desenvolvedor. Sem ativar o modo desenvolvedor, o menu da depuração USB não aparece.</p>
+          <p>No cabo, o celular mostra um aviso e pede que você autorize este computador. O DroidGuardian só lê o aparelho depois dessa autorização. O programa não usa root, não desbloqueia o bootloader e não desliga a proteção do Android. Depois da análise, você pode desligar a depuração USB.</p>
+          <p>A transferência de arquivos é outra função. Ela usa a rede Wi-Fi e não depende da depuração USB.</p>
+        </section>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <h2>Transferência de ponta a ponta</h2>
+          <p class="section-lead">Os arquivos saem de um aparelho com DroidGuardian e chegam ao outro na mesma rede. Não há servidor, nuvem nem outro intermediário no caminho.</p>
+        </div>
+        <div class="explain">
+          <section class="panel">
+            <h3>Direto entre os aparelhos</h3>
+            <p>A cópia acontece só entre os dois aparelhos pareados. O conteúdo não passa por um serviço do DroidGuardian e não é enviado para a internet.</p>
+            <ul>
+              <li>Os dois lados ligam a transferência; ela começa desligada</li>
+              <li>O anúncio na rede leva o nome do aparelho, sem código, senha nem lista de arquivos</li>
+              <li>Sem pareamento, nada é gravado</li>
+            </ul>
+          </section>
+          <section class="panel">
+            <h3>Pareamento e canal cifrado</h3>
+            <p>Na primeira vez, as duas telas mostram o mesmo código. A pessoa confere esse código. Ele não viaja pela rede. Um terceiro no meio da conexão faria as duas telas mostrarem códigos diferentes.</p>
+            <ul>
+              <li>Depois do pareamento, o conteúdo segue cifrado de ponta a ponta</li>
+              <li>No uso comum, quem recebe aceita cada envio</li>
+              <li>Prazo ou senha ligados por quem recebe podem dispensar esse aceite; fora dessas regras, o arquivo só entra depois do aceite</li>
+              <li>O instalador e o programa sempre perguntam antes de gravar</li>
+              <li>O arquivo só recebe o nome final depois que a conferência de integridade conclui</li>
+              <li>O histórico guarda nomes e resultado, nunca o conteúdo</li>
+            </ul>
+          </section>
+        </div>
       </section>
 
       <section class="section">
@@ -167,10 +210,11 @@
           <div class="feature-shot"><img src="screenshots/win-04-rede.png" alt="Rede e transferência" /></div>
           <div class="feature-copy">
             <h3>Rede e transferência</h3>
-            <p>A página Rede compara o Wi-Fi do computador e do celular. A transferência é uma função separada. Exige pareamento, aceite da leva e canal cifrado.</p>
+            <p>A página Rede compara o Wi-Fi do computador e do celular. A transferência é uma função à parte: os arquivos vão direto de um aparelho para o outro, cifrados de ponta a ponta, sem servidor, nuvem nem intermediário.</p>
             <ul>
               <li>Mesma rede, endereços e portas abertas no celular</li>
-              <li>Pareamento com código nas duas telas</li>
+              <li>Pareamento com código conferido nas duas telas</li>
+              <li>Aceite de quem recebe, ou prazo e senha ligados por quem recebe</li>
               <li>Pasta com subpastas e envio da mesma leva para vários aparelhos</li>
             </ul>
           </div>
@@ -222,7 +266,8 @@
           <ul>
               <li>Compara se o computador e o celular estão na mesma rede Wi-Fi</li>
               <li>Mostra endereços e portas abertas; dado indisponível não confirma segurança</li>
-              <li>Transfere arquivos com pareamento, aceite da leva e canal cifrado</li>
+              <li>Transfere arquivos direto entre aparelhos pareados, sem servidor, nuvem nem intermediário</li>
+              <li>Canal cifrado de ponta a ponta, com aceite da leva</li>
               <li>Histórico de transferências sem o conteúdo dos arquivos</li>
           </ul>
         </section>
@@ -254,7 +299,7 @@
         <ol class="steps">
         <li>Baixe o instalador mais recente nesta página ou na página de versões.</li>
         <li>Abra o arquivo e conclua a instalação. O programa cria atalhos e registra a desinstalação.</li>
-        <li>No celular, ligue a depuração USB e conecte o cabo.</li>
+        <li>No celular, ative o modo desenvolvedor, ligue a depuração USB e conecte o cabo. Autorize este computador quando o celular pedir.</li>
         <li>Em Conectar celular, atualize a lista e selecione o aparelho autorizado.</li>
         <li>Abra Analisar, inicie a análise e depois veja Resultados.</li>
         <li>O Companion é opcional. Instale, atualize ou remova só pela tela Conectar celular, com confirmação.</li>
@@ -281,7 +326,7 @@
         <div class="section-head">
           <h2>Privacidade</h2>
         </div>
-        <section class="panel"><p>A análise permanece neste computador. Ao abrir, o programa baixa a lista pública de indicadores e não envia dados do aparelho. Na rede local, o arquivo só é gravado depois do pareamento e do aceite da leva, em canal cifrado. Prazo ou senha ligados por quem recebe dispensam o aceite, mas instaladores e programas continuam pedindo aceite.</p></section>
+        <section class="panel"><p>A análise permanece neste computador. Ao abrir, o programa baixa a lista pública de indicadores e não envia dados do aparelho. A transferência usa só a rede local: os arquivos vão de ponta a ponta, direto entre aparelhos pareados, sem servidor, nuvem nem intermediário. Sem pareamento, nada é gravado. O arquivo só entra depois do aceite da leva, em canal cifrado, salvo quando quem recebe ligou prazo ou senha que dispensam esse aceite. O instalador e o programa sempre perguntam antes de gravar.</p></section>
       </section>
 
       <section class="section">
