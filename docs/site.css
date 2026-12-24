@@ -187,14 +187,16 @@ a:hover { text-decoration: underline; }
 .hero-art {
   display: flex;
   justify-content: center;
-  padding: 12px;
+  align-items: center;
+  padding: 0;
+  overflow: hidden;
   border-radius: 28px;
-  background: radial-gradient(circle at 50% 30%, #1a2744, #070b14 70%);
+  background: #ebf0fa;
 }
 
 .hero-art img {
-  width: min(320px, 100%);
-  filter: drop-shadow(0 18px 28px rgba(0, 69, 173, 0.22));
+  width: min(340px, 100%);
+  height: auto;
 }
 
 .section { margin: 42px 0; }
