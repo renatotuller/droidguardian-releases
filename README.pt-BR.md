@@ -51,7 +51,7 @@ O Android não deixa um computador comum ler, pelo cabo, a lista de aplicativos,
 
 ## Transferência de arquivos entre aparelhos, cifrada de ponta a ponta
 
-Os arquivos saem de um aparelho e chegam ao outro na mesma rede, sem passar por nuvem, servidor nem outro intermediário. Na primeira vez, as duas telas mostram o mesmo código. A pessoa confere esse código. Ele não viaja pela rede. Depois do pareamento, o conteúdo segue cifrado só entre esses aparelhos. Sem pareamento, nada é gravado. No uso comum, quem recebe aceita cada envio. Prazo ou senha, ligados por quem recebe, podem dispensar esse aceite. Fora dessas regras, o arquivo só entra depois do aceite. O instalador e o programa sempre perguntam antes de gravar.
+Os arquivos saem de um aparelho e chegam ao outro na mesma rede, sem passar por nuvem, servidor nem outro intermediário. Na primeira vez, as duas telas mostram o mesmo código. A pessoa confere esse código. Ele não viaja pela rede. Depois do pareamento, o conteúdo segue cifrado só entre esses aparelhos. Sem pareamento, nada é gravado. No uso comum, quem recebe aceita cada envio. Prazo ou senha, ligados por quem recebe, podem dispensar esse aceite. Fora dessas regras, o arquivo só entra depois do aceite. Instaladores e programas sempre perguntam antes de gravar.
 
 ## O que o programa não faz
 
