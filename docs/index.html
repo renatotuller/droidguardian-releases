@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DroidGuardian</title>
+    <link rel="icon" href="media/favicon.ico" />
+    <script>
+      (function () {
+        var langs = (navigator.languages && navigator.languages.length)
+          ? navigator.languages
+          : [navigator.language || "en"];
+        var map = [
+          { prefix: "pt", page: "pt.html" },
+          { prefix: "es", page: "es.html" },
+          { prefix: "fr", page: "fr.html" },
+          { prefix: "zh", page: "zh.html" },
+          { prefix: "en", page: "en.html" }
+        ];
+        for (var i = 0; i < langs.length; i++) {
+          var code = String(langs[i] || "").toLowerCase();
+          for (var j = 0; j < map.length; j++) {
+            if (code.indexOf(map[j].prefix) === 0) {
+              location.replace(map[j].page);
+              return;
+            }
+          }
+        }
+        location.replace("en.html");
+      })();
+    </script>
+  </head>
+  <body>
+    <p><a href="pt.html">Português (Brasil)</a> · <a href="en.html">English</a> · <a href="es.html">Español</a> · <a href="fr.html">Français</a> · <a href="zh.html">中文</a></p>
+  </body>
+</html>

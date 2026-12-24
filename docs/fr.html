@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="DroidGuardian analyse un téléphone Android depuis l'ordinateur, par câble USB, et signale des indices de risque dans les applications, les autorisations et les réglages. Le Companion, sur l'appareil, est facultatif. L'analyse reste sur cet ordinateur, sans root, et ne remplace pas un antivirus." />
+    <title>DroidGuardian — diagnostic Android sous Windows</title>
+    <link rel="icon" href="media/favicon.ico" />
+    <link rel="stylesheet" href="site.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="fr.html">
+          <img src="media/logo.png" alt="" />
+          <span><strong>DroidGuardian</strong><span>Diagnostic Android</span></span>
+        </a>
+        <nav class="lang" aria-label="Language">
+        <a href="pt.html">PT</a>
+        <a href="en.html">EN</a>
+        <a href="es.html">ES</a>
+        <a href="fr.html" aria-current="page">FR</a>
+        <a href="zh.html">中文</a>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap">
+      <section class="hero">
+        <div>
+          <p class="kicker">Diagnostic Android</p>
+          <h1>DroidGuardian</h1>
+          <p class="lead">DroidGuardian analyse un téléphone Android depuis l'ordinateur, par câble USB, et signale des indices de risque dans les applications, les autorisations et les réglages. Le Companion, sur l'appareil, est facultatif. L'analyse reste sur cet ordinateur, sans root, et ne remplace pas un antivirus.</p>
+          <div class="cta-row" data-setup-cta>
+            <a class="cta cta-primary" data-setup-link data-fallback-version="0.4.14" data-fallback-setup="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.14/DroidGuardian-0.4.14-setup.exe" href="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.14/DroidGuardian-0.4.14-setup.exe">Télécharger l'installateur Windows</a>
+            <a class="cta cta-secondary" href="https://github.com/renatotuller/droidguardian-releases/releases">Voir les versions sur GitHub</a>
+            <p class="cta-version" data-setup-version>Version : 0.4.14</p>
+          </div>
+          <p class="note">Une donnée indisponible ne signifie pas que l'appareil est sûr. Utilisez ce programme seulement sur vos appareils ou avec l'autorisation du propriétaire.</p>
+        </div>
+        <div class="hero-art">
+          <img src="media/mascote.png" alt="" />
+        </div>
+      </section>
+
+      <section class="section" id="telas">
+        <div class="section-head">
+          <h2>Écrans du programme</h2>
+          <p class="section-lead">Un défilement automatique des écrans Windows et Android. Mettez en pause en passant la souris ou utilisez les flèches.</p>
+        </div>
+        <div class="gallery" data-gallery>
+          <div class="gallery-stage">
+          <figure class="gallery-slide" data-caption="Windows · Connecter le téléphone">
+            <div class="frame-window"><img src="screenshots/win-01-conexao.png" alt="Windows · Connecter le téléphone" /></div>
+          </figure>
+          <figure class="gallery-slide" data-caption="Windows · Analyser">
+            <div class="frame-window"><img src="screenshots/win-02-analisar.png" alt="Windows · Analyser" /></div>
+          </figure>
+          <figure class="gallery-slide" data-caption="Windows · Résultats">
+            <div class="frame-window"><img src="screenshots/win-03-resultados.png" alt="Windows · Résultats" /></div>
+          </figure>
+          <figure class="gallery-slide" data-caption="Windows · Réseau">
+            <div class="frame-window"><img src="screenshots/win-04-rede.png" alt="Windows · Réseau" /></div>
+          </figure>
+          <figure class="gallery-slide" data-caption="Windows · Transférer des fichiers">
+            <div class="frame-window"><img src="screenshots/win-05-transferir.png" alt="Windows · Transférer des fichiers" /></div>
+          </figure>
+          <figure class="gallery-slide" data-caption="Windows · Processus">
+            <div class="frame-window"><img src="screenshots/win-06-processos.png" alt="Windows · Processus" /></div>
+          </figure>
+          <figure class="gallery-slide" data-caption="Windows · Aide">
+            <div class="frame-window"><img src="screenshots/win-07-ajuda.png" alt="Windows · Aide" /></div>
+          </figure>
+          <figure class="gallery-slide" data-caption="Windows · Paramètres">
+            <div class="frame-window"><img src="screenshots/win-08-configuracoes.png" alt="Windows · Paramètres" /></div>
+          </figure>
+          <figure class="gallery-slide" data-caption="Android · Accueil">
+            <div class="frame-phone"><img src="screenshots/and-01-inicio.png" alt="Android · Accueil" /></div>
+          </figure>
+          <figure class="gallery-slide" data-caption="Android · Protection">
+            <div class="frame-phone"><img src="screenshots/and-02-protecao.png" alt="Android · Protection" /></div>
+          </figure>
+          <figure class="gallery-slide" data-caption="Android · Fichiers">
+            <div class="frame-phone"><img src="screenshots/and-03-arquivos.png" alt="Android · Fichiers" /></div>
+          </figure>
+          <figure class="gallery-slide" data-caption="Android · Rapport">
+            <div class="frame-phone"><img src="screenshots/and-04-relatorio.png" alt="Android · Rapport" /></div>
+          </figure>
+          <figure class="gallery-slide" data-caption="Android · Réglages">
+            <div class="frame-phone"><img src="screenshots/and-05-ajustes.png" alt="Android · Réglages" /></div>
+          </figure>
+          </div>
+          <p class="gallery-caption" data-gallery-caption></p>
+          <div class="gallery-controls">
+            <button class="gallery-nav" type="button" data-gallery-prev aria-label="Écran précédent">‹</button>
+            <div class="gallery-dots" data-gallery-dots></div>
+            <button class="gallery-nav" type="button" data-gallery-next aria-label="Écran suivant">›</button>
+          </div>
+          <p class="gallery-hint">Change d'écran automatiquement toutes les quelques secondes</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <h2>Ce qu'il vous faut</h2>
+          <p class="section-lead">Le programme principal fonctionne sous Windows. Le téléphone se connecte par le débogage USB. Le Companion est facultatif.</p>
+        </div>
+        <dl class="compat">
+          <dt>Ordinateur</dt>
+          <dd>Windows, avec l'installateur DroidGuardian.</dd>
+          <dt>Téléphone</dt>
+          <dd>Android avec débogage USB pour l'analyse complète. Le Companion exige Android 8 ou une version ultérieure.</dd>
+          <dt>Câble</dt>
+          <dd>L'analyse complète se fait toujours par câble USB.</dd>
+          <dt>Réseau</dt>
+          <dd>Le transfert de fichiers utilise le même réseau Wi-Fi. Il exige un appairage, l'acceptation du lot et un canal chiffré.</dd>
+          <dt>Langues</dt>
+          <dd>Português, English, Español, Français et 中文.</dd>
+          <dt>Prix</dt>
+          <dd>Gratuit pour un usage personnel.</dd>
+        </dl>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <p class="kicker">Sur l'ordinateur et sur le téléphone</p>
+          <h2>Fonctions mises en avant</h2>
+          <p class="section-lead">De la connexion par câble au rapport, en passant par le réseau local et le Companion facultatif.</p>
+        </div>
+        <div class="features">
+        <article class="feature">
+          <div class="feature-shot"><img src="screenshots/win-01-conexao.png" alt="Connecter et analyser" /></div>
+          <div class="feature-copy">
+            <h3>Connecter et analyser</h3>
+            <p>Branchez le téléphone par câble, autorisez le débogage USB et choisissez ce qu'il faut examiner.</p>
+            <ul>
+              <li>Liste des appareils et état de l'autorisation</li>
+              <li>Companion facultatif, installé seulement après votre confirmation</li>
+              <li>Modules d'analyse que vous cochez avant de commencer</li>
+            </ul>
+          </div>
+        </article>
+        <article class="feature reverse">
+          <div class="feature-shot"><img src="screenshots/win-03-resultados.png" alt="Résultats et rapport" /></div>
+          <div class="feature-copy">
+            <h3>Résultats et rapport</h3>
+            <p>Le résultat regroupe les indices par niveau et indique clairement ce que la lecture n'a pas pu obtenir.</p>
+            <ul>
+              <li>Applications, autorisations, origine et réglages sensibles</li>
+              <li>Export HTML et PDF</li>
+              <li>Une donnée indisponible reste marquée comme indisponible</li>
+            </ul>
+          </div>
+        </article>
+        <article class="feature">
+          <div class="feature-shot"><img src="screenshots/win-06-processos.png" alt="Processus et appareil" /></div>
+          <div class="feature-copy">
+            <h3>Processus et appareil</h3>
+            <p>Tant que le téléphone est autorisé sur le câble, le programme montre les processus, la mémoire et ce qui est en cours d'exécution.</p>
+            <ul>
+              <li>Mémoire, CPU et liste des processus</li>
+              <li>Arrêter une application tierce seulement après confirmation</li>
+              <li>Réglages du téléphone et analyses précédentes</li>
+            </ul>
+          </div>
+        </article>
+        <article class="feature reverse">
+          <div class="feature-shot"><img src="screenshots/win-04-rede.png" alt="Réseau et transfert" /></div>
+          <div class="feature-copy">
+            <h3>Réseau et transfert</h3>
+            <p>La page Réseau compare le Wi-Fi de l'ordinateur et du téléphone. Le transfert est une fonction séparée. Il exige un appairage, l'acceptation du lot et un canal chiffré.</p>
+            <ul>
+              <li>Même réseau, adresses et ports ouverts sur le téléphone</li>
+              <li>Appairage avec un code sur les deux écrans</li>
+              <li>Dossier avec sous-dossiers et envoi du même lot vers plusieurs appareils</li>
+            </ul>
+          </div>
+        </article>
+        <article class="feature">
+          <div class="feature-shot is-phone"><img src="screenshots/and-02-protecao.png" alt="Companion sur le téléphone" /></div>
+          <div class="feature-copy">
+            <h3>Companion sur le téléphone</h3>
+            <p>L'application du téléphone montre l'avancement, fait l'analyse qu'Android permet à une application ordinaire et peut enregistrer des événements si vous activez cet enregistrement.</p>
+            <ul>
+              <li>Installation seulement depuis l'écran Connecter le téléphone, avec confirmation</li>
+              <li>Ne lit pas les messages, l'écran, les identifiants ni le texte saisi</li>
+              <li>Thème clair, sombre ou automatique</li>
+            </ul>
+          </div>
+        </article>
+        <article class="feature reverse">
+          <div class="feature-shot"><img src="screenshots/win-07-ajuda.png" alt="Aide et langues" /></div>
+          <div class="feature-copy">
+            <h3>Aide et langues</h3>
+            <p>L'aide et le manuel restent dans le programme. La langue peut être choisie sous Windows et dans le Companion.</p>
+            <ul>
+              <li>Recherche dans l'aide et manuel pas à pas</li>
+              <li>Cinq langues</li>
+              <li>Thème clair ou sombre sur l'ordinateur</li>
+            </ul>
+          </div>
+        </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <h2>Tout ce que l'outil propose</h2>
+          <p class="section-lead">Vue complète, groupée par usage.</p>
+        </div>
+        <div class="catalog">
+        <section class="panel">
+          <h3>Analyse sur l'ordinateur</h3>
+          <ul>
+              <li>Liste les applications, les autorisations, l'origine de l'installation et les réglages sensibles</li>
+              <li>Examine les APK et compare les empreintes avec une base locale d'indicateurs</li>
+              <li>Affiche les processus, la mémoire et les connexions tant que le téléphone est autorisé sur le câble</li>
+              <li>Exporte des rapports HTML et PDF ; les données restent sur cet ordinateur</li>
+          </ul>
+        </section>
+        <section class="panel">
+          <h3>Réseau et fichiers</h3>
+          <ul>
+              <li>Vérifie si l'ordinateur et le téléphone sont sur le même réseau Wi-Fi</li>
+              <li>Affiche les adresses et les ports ouverts ; une donnée indisponible ne confirme pas la sécurité</li>
+              <li>Transfère des fichiers avec appairage, acceptation du lot et canal chiffré</li>
+              <li>Historique des transferts sans le contenu des fichiers</li>
+          </ul>
+        </section>
+        <section class="panel">
+          <h3>Companion</h3>
+          <ul>
+              <li>Suit l'avancement de l'analyse faite par l'ordinateur</li>
+              <li>Analyse locale avec les API publiques d'Android</li>
+              <li>Journal local d'événements, seulement si vous l'activez</li>
+              <li>Fichiers, rapport court et réglages de langue et d'apparence</li>
+          </ul>
+        </section>
+        <section class="panel">
+          <h3>Usage quotidien</h3>
+          <ul>
+              <li>Aide avec recherche et manuel</li>
+              <li>Cinq langues</li>
+              <li>Installateur Windows avec raccourcis et désinstallation</li>
+              <li>Mise à jour depuis ce site et depuis la page des versions</li>
+          </ul>
+        </section>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <h2>Comment installer</h2>
+        </div>
+        <ol class="steps">
+        <li>Téléchargez l'installateur le plus récent sur cette page ou sur la page des versions.</li>
+        <li>Ouvrez le fichier et terminez l'installation. Le programme crée des raccourcis et enregistre la désinstallation.</li>
+        <li>Sur le téléphone, activez le débogage USB et branchez le câble.</li>
+        <li>Dans Connecter le téléphone, actualisez la liste et sélectionnez l'appareil autorisé.</li>
+        <li>Ouvrez Analyser, lancez l'analyse, puis consultez Résultats.</li>
+        <li>Le Companion est facultatif. Installez-le, mettez-le à jour ou retirez-le seulement depuis l'écran Connecter le téléphone, avec confirmation.</li>
+        </ol>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <h2>Ce que ce programme ne fait pas</h2>
+        </div>
+        <section class="panel">
+          <ul>
+          <li>Il n'utilise ni root, ni exploit, ni déverrouillage du bootloader.</li>
+          <li>Il ne capture pas les messages, l'écran, les identifiants ni le texte saisi.</li>
+          <li>Il n'installe ni ne retire d'application sans votre confirmation.</li>
+          <li>Il n'envoie pas le contenu de l'analyse à un service externe.</li>
+          <li>Il ne traite pas une donnée indisponible comme sûre.</li>
+          <li>Il ne remplace pas un antivirus et ne retire pas d'applications tout seul.</li>
+          </ul>
+        </section>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <h2>Confidentialité</h2>
+        </div>
+        <section class="panel"><p>L'analyse reste sur cet ordinateur. À l'ouverture, le programme télécharge la liste publique d'indicateurs et n'envoie pas les données de l'appareil. Sur le réseau local, le fichier n'est enregistré qu'après l'appairage et l'acceptation du lot, par un canal chiffré. Une durée ou un mot de passe activés par la personne qui reçoit dispensent de l'acceptation, mais les installateurs et les programmes continuent de la demander.</p></section>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <h2>Usage et responsabilité</h2>
+        </div>
+        <section class="panel">
+          <ul>
+          <li>Programme gratuit pour un usage personnel sur vos appareils ou avec l'autorisation du propriétaire.</li>
+          <li>Le logiciel est fourni tel quel, sans garantie.</li>
+          <li>Un indice mérite un examen. Ce n'est pas une preuve de compromission.</li>
+          <li>La republication commerciale de l'installateur comme s'il s'agissait d'un autre produit n'est pas autorisée.</li>
+          </ul>
+        </section>
+      </section>
+
+      <footer class="footer">Contact : renatotuller@gmail.com · Site : renatotuller.com</footer>
+    </main>
+    <script src="gallery.js"></script>
+    <script src="version.js"></script>
+  </body>
+</html>
