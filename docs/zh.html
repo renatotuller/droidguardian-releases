@@ -33,13 +33,29 @@
           <h1>DroidGuardian</h1>
           <p class="lead">DroidGuardian 通过 USB 线从计算机检查 Android 手机，并指出应用、权限和设置中的风险迹象。这里所说的风险，是指应用或系统设置使数据暴露、跟踪手机的使用情况，或削弱 Android 的防护。迹象值得复核，并不能证明手机已被入侵。手机上的 Companion 为可选。分析保留在这台计算机上，不使用 root，也不能替代杀毒软件。</p>
           <div class="cta-row" data-setup-cta>
-            <a class="cta cta-primary" data-setup-link data-fallback-version="0.4.16" data-fallback-setup="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.16/DroidGuardian-0.4.16-setup.exe" href="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.16/DroidGuardian-0.4.16-setup.exe">下载 Windows 安装程序</a>
-            <p class="cta-version" data-setup-version>版本：0.4.16</p>
+            <a class="cta cta-primary" data-setup-link data-fallback-version="0.4.17" data-fallback-setup="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.17/DroidGuardian-0.4.17-setup.exe" href="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.17/DroidGuardian-0.4.17-setup.exe">下载 Windows 安装程序</a>
+            <p class="cta-version" data-setup-version>版本：0.4.17</p>
           </div>
         </div>
         <div class="hero-art">
           <img src="media/mascote.png?v=20261224b" alt="" />
         </div>
+      </section>
+
+      <section class="section" id="novidades">
+        <div class="section-head">
+          <h2>0.4.17 版本新功能</h2>
+        </div>
+        <section class="panel">
+          <ul>
+              <li>支持对迹象进行引导式复核，并为每台设备分别保存备注。提供按类型查看权限的面板。</li>
+              <li>支持创建受密码保护的历史备份，并从该备份恢复历史。没有密码将无法恢复备份。可选的自动删除旧分析功能。</li>
+              <li>当不同频段的 Wi-Fi 网络很可能是同一网络时，程序会给出提示。此提示并不能确认这些设备连接的是同一台路由器，也不能确认该网络是安全的。您也可以手动关联网络。</li>
+              <li>传输队列。队列中的传输仍然需要配对和端到端加密通道，并遵循相同的批次接受规则。</li>
+              <li>Companion 中可选的分析提醒，可设置为每周或每月提醒。此提醒仅显示通知，不会启动分析。</li>
+              <li>可选的新版本提醒，默认关闭。</li>
+          </ul>
+        </section>
       </section>
 
       <section class="section" id="telas">
@@ -338,7 +354,8 @@
         <div class="section-head">
           <h2>隐私</h2>
         </div>
-        <section class="panel"><p>分析保留在这台计算机上。程序打开时，会下载公开指标列表，不会发送设备数据。文件传输只使用本地网络：文件在已配对的设备之间直接传输，并采用端到端加密，没有服务器、云端或其他中间环节。未配对时不会写入任何内容。文件只有在接受该批次之后才会经加密通道写入，除非接收方开启了可免去这次接受的时限或密码。安装包和程序在写入前始终会询问。</p></section>
+        <section class="panel"><p>分析保留在这台计算机上。程序打开时，会下载公开指标列表，不会发送设备数据。文件传输只使用本地网络：文件在已配对的设备之间直接传输，并采用端到端加密，没有服务器、云端或其他中间环节。未配对时不会写入任何内容。文件只有在接受该批次之后才会经加密通道写入，除非接收方开启了可免去这次接受的时限或密码。安装包和程序在写入前始终会询问。</p>
+          <p>如果您启用新版本提醒，程序会自动查询 DroidGuardian 公开网站，以检查是否有新版本。您也可以点击“立即检查”按钮手动进行此查询。在这两种情况下，程序都不会发送设备数据。</p></section>
       </section>
 
       <section class="section">

@@ -33,13 +33,29 @@
           <h1>DroidGuardian</h1>
           <p class="lead">DroidGuardian analyse un téléphone Android depuis l'ordinateur, par câble USB, et signale des indices de risque dans les applications, les autorisations et les réglages. Ici, le risque est qu'une application ou un réglage du système expose des données, suive l'utilisation de l'appareil ou affaiblisse la protection d'Android. Un indice mérite un examen et ne prouve pas que l'appareil a été compromis. Le Companion, sur le téléphone, est facultatif. L'analyse reste sur cet ordinateur, sans root, et ne remplace pas un antivirus.</p>
           <div class="cta-row" data-setup-cta>
-            <a class="cta cta-primary" data-setup-link data-fallback-version="0.4.16" data-fallback-setup="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.16/DroidGuardian-0.4.16-setup.exe" href="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.16/DroidGuardian-0.4.16-setup.exe">Télécharger l'installateur Windows</a>
-            <p class="cta-version" data-setup-version>Version : 0.4.16</p>
+            <a class="cta cta-primary" data-setup-link data-fallback-version="0.4.17" data-fallback-setup="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.17/DroidGuardian-0.4.17-setup.exe" href="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.17/DroidGuardian-0.4.17-setup.exe">Télécharger l'installateur Windows</a>
+            <p class="cta-version" data-setup-version>Version : 0.4.17</p>
           </div>
         </div>
         <div class="hero-art">
           <img src="media/mascote.png?v=20261224b" alt="" />
         </div>
+      </section>
+
+      <section class="section" id="novidades">
+        <div class="section-head">
+          <h2>Nouveautés de la version 0.4.17</h2>
+        </div>
+        <section class="panel">
+          <ul>
+              <li>Examen guidé des indices, avec des notes distinctes pour chaque appareil. Tableau des autorisations par type.</li>
+              <li>Sauvegarde de l'historique protégée par mot de passe et restauration de l'historique à partir de cette sauvegarde. Sans le mot de passe, il est impossible de récupérer la sauvegarde. Suppression automatique facultative des anciennes analyses.</li>
+              <li>Le programme indique lorsque des réseaux Wi-Fi utilisant des bandes différentes sont probablement le même réseau. Cette indication ne confirme ni que les appareils sont connectés au même routeur, ni que le réseau est sûr. Vous pouvez également associer des réseaux manuellement.</li>
+              <li>File d'attente des transferts. Les transferts en file d'attente exigent toujours un appairage et un canal chiffré de bout en bout, et suivent les mêmes règles d'acceptation du lot.</li>
+              <li>Rappel d'analyse facultatif dans le Companion, chaque semaine ou chaque mois. Le rappel affiche uniquement une notification et ne lance pas d'analyse.</li>
+              <li>Notification facultative de nouvelle version, désactivée par défaut.</li>
+          </ul>
+        </section>
       </section>
 
       <section class="section" id="telas">
@@ -338,7 +354,8 @@
         <div class="section-head">
           <h2>Confidentialité</h2>
         </div>
-        <section class="panel"><p>L'analyse reste sur cet ordinateur. À l'ouverture, le programme télécharge la liste publique d'indicateurs et n'envoie pas les données de l'appareil. Le transfert de fichiers utilise seulement le réseau local : les fichiers vont directement entre les appareils appairés, chiffrés de bout en bout, sans serveur, cloud ni intermédiaire. Sans appairage, rien n'est enregistré. Le fichier n'entre qu'après l'acceptation du lot, par un canal chiffré, sauf si la personne qui reçoit a activé une durée ou un mot de passe qui dispensent de cette acceptation. Les installateurs et les programmes demandent toujours l'acceptation avant que le fichier soit enregistré.</p></section>
+        <section class="panel"><p>L'analyse reste sur cet ordinateur. À l'ouverture, le programme télécharge la liste publique d'indicateurs et n'envoie pas les données de l'appareil. Le transfert de fichiers utilise seulement le réseau local : les fichiers vont directement entre les appareils appairés, chiffrés de bout en bout, sans serveur, cloud ni intermédiaire. Sans appairage, rien n'est enregistré. Le fichier n'entre qu'après l'acceptation du lot, par un canal chiffré, sauf si la personne qui reçoit a activé une durée ou un mot de passe qui dispensent de cette acceptation. Les installateurs et les programmes demandent toujours l'acceptation avant que le fichier soit enregistré.</p>
+          <p>Si vous activez la notification de nouvelle version, le programme consulte automatiquement le site public de DroidGuardian pour vérifier si une nouvelle version est disponible. Vous pouvez également effectuer cette vérification manuellement avec le bouton Vérifier maintenant. Dans les deux cas, le programme n'envoie pas de données de l'appareil.</p></section>
       </section>
 
       <section class="section">

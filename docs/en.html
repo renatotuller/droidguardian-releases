@@ -33,13 +33,29 @@
           <h1>DroidGuardian</h1>
           <p class="lead">DroidGuardian inspects an Android phone from the computer over a USB cable and points to risk indications in apps, permissions, and settings. Here, risk means that an app or a system setting exposes data, tracks how the phone is used, or weakens Android’s protection. An indication deserves review and does not prove that the phone was compromised. Companion, on the phone, is optional. The analysis stays on this computer, does not use root, and does not replace antivirus software.</p>
           <div class="cta-row" data-setup-cta>
-            <a class="cta cta-primary" data-setup-link data-fallback-version="0.4.16" data-fallback-setup="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.16/DroidGuardian-0.4.16-setup.exe" href="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.16/DroidGuardian-0.4.16-setup.exe">Download the Windows installer</a>
-            <p class="cta-version" data-setup-version>Version: 0.4.16</p>
+            <a class="cta cta-primary" data-setup-link data-fallback-version="0.4.17" data-fallback-setup="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.17/DroidGuardian-0.4.17-setup.exe" href="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.17/DroidGuardian-0.4.17-setup.exe">Download the Windows installer</a>
+            <p class="cta-version" data-setup-version>Version: 0.4.17</p>
           </div>
         </div>
         <div class="hero-art">
           <img src="media/mascote.png?v=20261224b" alt="" />
         </div>
+      </section>
+
+      <section class="section" id="novidades">
+        <div class="section-head">
+          <h2>What’s new in version 0.4.17</h2>
+        </div>
+        <section class="panel">
+          <ul>
+              <li>Guided review of indications, with separate notes for each device. Panel showing permissions by type.</li>
+              <li>Password-protected history backup and restoration of your history from that backup. Without the password, the backup cannot be recovered. Optional automatic deletion of old analyses.</li>
+              <li>The program indicates when Wi-Fi networks on different bands are probably the same network. This indication does not confirm that the devices are connected to the same router or that the network is safe. You can also associate networks manually.</li>
+              <li>Transfer queue. Queued transfers still require pairing and an end-to-end encrypted channel and follow the same rules for acceptance of the batch.</li>
+              <li>Optional weekly or monthly analysis reminder in Companion. The reminder only shows a notification and does not start an analysis.</li>
+              <li>Optional new version notifications, turned off by default.</li>
+          </ul>
+        </section>
       </section>
 
       <section class="section" id="telas">
@@ -338,7 +354,8 @@
         <div class="section-head">
           <h2>Privacy</h2>
         </div>
-        <section class="panel"><p>The analysis stays on this computer. On launch, the program downloads the public indicator list and does not send device data. File transfer uses only the local network: files go directly between paired devices, encrypted end to end, with no server, cloud, or intermediary. Without pairing, nothing is saved. A file is saved only after acceptance of the batch, over an encrypted channel, unless the receiver turned on a time window or password that waives that acceptance. Installers and programs always ask before the file is saved.</p></section>
+        <section class="panel"><p>The analysis stays on this computer. On launch, the program downloads the public indicator list and does not send device data. File transfer uses only the local network: files go directly between paired devices, encrypted end to end, with no server, cloud, or intermediary. Without pairing, nothing is saved. A file is saved only after acceptance of the batch, over an encrypted channel, unless the receiver turned on a time window or password that waives that acceptance. Installers and programs always ask before the file is saved.</p>
+          <p>If you turn on new version notifications, the program automatically checks the public DroidGuardian website to see if a new version is available. You can also check manually with the Check now button. In both cases, the program does not send device data.</p></section>
       </section>
 
       <section class="section">

@@ -33,13 +33,29 @@
           <h1>DroidGuardian</h1>
           <p class="lead">O DroidGuardian analisa um celular Android pelo computador, por meio do cabo USB, e aponta indícios de risco em aplicativos, permissões e configurações. Aqui, o risco é o de um aplicativo ou de uma configuração do sistema expor dados, acompanhar o uso do aparelho ou enfraquecer a proteção do Android. Um indício merece revisão e não prova que o aparelho foi comprometido. O Companion, no celular, é opcional. A análise permanece neste computador, sem root, e não substitui um antivírus.</p>
           <div class="cta-row" data-setup-cta>
-            <a class="cta cta-primary" data-setup-link data-fallback-version="0.4.16" data-fallback-setup="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.16/DroidGuardian-0.4.16-setup.exe" href="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.16/DroidGuardian-0.4.16-setup.exe">Baixar instalador do Windows</a>
-            <p class="cta-version" data-setup-version>Versão: 0.4.16</p>
+            <a class="cta cta-primary" data-setup-link data-fallback-version="0.4.17" data-fallback-setup="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.17/DroidGuardian-0.4.17-setup.exe" href="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.17/DroidGuardian-0.4.17-setup.exe">Baixar instalador do Windows</a>
+            <p class="cta-version" data-setup-version>Versão: 0.4.17</p>
           </div>
         </div>
         <div class="hero-art">
           <img src="media/mascote.png?v=20261224b" alt="" />
         </div>
+      </section>
+
+      <section class="section" id="novidades">
+        <div class="section-head">
+          <h2>Novidades da versão 0.4.17</h2>
+        </div>
+        <section class="panel">
+          <ul>
+              <li>Revisão guiada dos indícios, com anotações separadas para cada aparelho. Painel de permissões por tipo.</li>
+              <li>Backup do histórico protegido por senha e restauração do histórico a partir desse backup. Sem a senha, não é possível recuperar o backup. Exclusão automática opcional de análises antigas.</li>
+              <li>O programa indica quando redes Wi-Fi em bandas diferentes provavelmente são a mesma rede. Essa indicação não confirma que os aparelhos estejam no mesmo roteador nem que a rede seja segura. Você também pode associar redes manualmente.</li>
+              <li>Fila de transferências. As transferências na fila continuam exigindo pareamento e canal cifrado de ponta a ponta e seguem as mesmas regras de aceite da leva.</li>
+              <li>Lembrete opcional de análise no Companion, com frequência semanal ou mensal. O lembrete apenas mostra uma notificação e não inicia uma análise.</li>
+              <li>Aviso opcional de nova versão, desligado por padrão.</li>
+          </ul>
+        </section>
       </section>
 
       <section class="section" id="telas">
@@ -338,7 +354,8 @@
         <div class="section-head">
           <h2>Privacidade</h2>
         </div>
-        <section class="panel"><p>A análise permanece neste computador. Ao abrir o programa, ele baixa a lista pública de indicadores e não envia dados do aparelho. A transferência de arquivos usa só a rede local: os arquivos vão direto entre aparelhos pareados, cifrados de ponta a ponta, sem servidor, nuvem nem intermediário. Sem pareamento, nada é gravado. O arquivo só entra depois do aceite da leva, em canal cifrado, salvo quando quem recebe ligou prazo ou senha que dispensam esse aceite. Instaladores e programas sempre perguntam antes de gravar.</p></section>
+        <section class="panel"><p>A análise permanece neste computador. Ao abrir o programa, ele baixa a lista pública de indicadores e não envia dados do aparelho. A transferência de arquivos usa só a rede local: os arquivos vão direto entre aparelhos pareados, cifrados de ponta a ponta, sem servidor, nuvem nem intermediário. Sem pareamento, nada é gravado. O arquivo só entra depois do aceite da leva, em canal cifrado, salvo quando quem recebe ligou prazo ou senha que dispensam esse aceite. Instaladores e programas sempre perguntam antes de gravar.</p>
+          <p>Se você ativar o aviso de nova versão, o programa consulta automaticamente o site público do DroidGuardian para verificar se há uma nova versão. Você também pode fazer essa consulta manualmente com o botão Verificar agora. Em ambos os casos, o programa não envia dados do aparelho.</p></section>
       </section>
 
       <section class="section">
