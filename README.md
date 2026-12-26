@@ -22,12 +22,12 @@ DroidGuardian inspects an Android phone from the computer over a USB cable and p
 
 Download the latest installer from **[Releases](https://github.com/renatotuller/droidguardian-releases/releases/latest)**.
 
-Current version: **0.4.18**.
+Current version: **0.4.19**.
 
 ## Installation
 
-1. Download `DroidGuardian-0.4.18-setup.exe`.
-2. Open the file and finish the installation. The program creates shortcuts and registers the uninstall entry.
+1. Download `DroidGuardian-0.4.19-setup.exe`.
+2. Open the file. When the installer asks, set and confirm an uninstall password of 8 to 128 characters. Then finish the installation. The installer creates shortcuts and registers the uninstall entry.
 3. On the phone, turn on Developer mode and USB debugging, then connect the cable. Authorize this computer when the phone asks.
 4. On the Connect phone screen, refresh the list and select the authorized device.
 5. Companion is optional. Install, update, or remove it only from the Connect phone screen, with confirmation.
@@ -44,6 +44,10 @@ The site screenshots show the Windows program and the Android Companion. Network
 - On the Network page, compares Wi-Fi on the computer with Wi-Fi on the phone. Unavailable data does not confirm that the networks are the same or that the device is safe.
 - Exports HTML and PDF reports. Analysis data stays on this computer.
 - Exchanges files directly with other devices that use DroidGuardian on the same Wi-Fi network, with no server, cloud, or intermediary. The copy travels encrypted end to end, after pairing and acceptance of the batch.
+- On the Windows page, you can turn on Monitor programs and Monitor the Windows Registry separately. DroidGuardian records when programs are installed, updated, or uninstalled and when the Windows Registry changes. Both options are turned off by default and are turned on only after you confirm. During monitoring, DroidGuardian only reads this information. Monitoring works while DroidGuardian is open or in the notification area. You can also turn on Start with Windows, which opens DroidGuardian in the notification area when you sign in to Windows.
+- DroidGuardian reads all accessible areas of the Windows Registry, including those of other users whose profiles are loaded. These areas may contain confidential data. An unavailable area was not included in the read. This does not mean the computer is safe. A change does not confirm a threat. DroidGuardian points to indications and does not replace an antivirus.
+- Daily backup of the Windows Registry is turned on by default and creates one backup per day while Monitor the Windows Registry is turned on. You can turn off Daily backup or create a manual backup. DroidGuardian saves the history and backups in encrypted form and keeps them only on this computer. Backups contain only the accessible areas of the Windows Registry. They depend on the Windows account used to create them and may not open in another account or on another computer. You can verify the integrity of backups and compare them. After you confirm, you can also export a Windows Registry key from a backup to a .reg file. The exported file is not encrypted and may contain confidential data. Importing this file changes the Windows Registry and may damage Windows. DroidGuardian does not restore Windows automatically.
+- To uninstall DroidGuardian, you must enter an uninstall password of 8 to 128 characters, which you set during installation. If you update from an earlier version that does not yet have this password, the installer will also ask you to set one. Subsequent updates keep the same password. Keep the password in a safe place. A forgotten uninstall password cannot be recovered.
 
 ## Why USB debugging is required
 
@@ -56,7 +60,7 @@ Files leave one device and arrive on the other on the same network, without pass
 ## What the program does not do
 
 - It does not use root, exploits, or bootloader unlock.
-- It does not capture messages, the screen, credentials, or typed text.
+- It does not capture messages, the screen, or typed text. The phone analysis does not capture credentials. If you turn on Windows Registry monitoring, the saved data and backups may contain credentials already stored in the Windows Registry.
 - It does not install or remove apps without your confirmation.
 - It does not send the analysis contents to an external service.
 - It does not treat unavailable data as safe.

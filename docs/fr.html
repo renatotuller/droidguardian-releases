@@ -17,7 +17,7 @@
           <img src="media/logo.png" alt="" />
           <span><strong>DroidGuardian</strong><span>Diagnostic Android</span></span>
         </a>
-        <nav class="lang" aria-label="Language">
+        <nav class="lang" aria-label="Langue">
         <a href="pt.html">PT</a>
         <a href="en.html">EN</a>
         <a href="es.html">ES</a>
@@ -33,8 +33,8 @@
           <h1>DroidGuardian</h1>
           <p class="lead">DroidGuardian analyse un téléphone Android depuis l'ordinateur, par câble USB, et signale des indices de risque dans les applications, les autorisations et les réglages. Ici, le risque est qu'une application ou un réglage du système expose des données, suive l'utilisation de l'appareil ou affaiblisse la protection d'Android. Un indice mérite un examen et ne prouve pas que l'appareil a été compromis. Le Companion, sur le téléphone, est facultatif. L'analyse reste sur cet ordinateur, sans root, et ne remplace pas un antivirus.</p>
           <div class="cta-row" data-setup-cta>
-            <a class="cta cta-primary" data-setup-link data-fallback-version="0.4.18" data-fallback-setup="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.18/DroidGuardian-0.4.18-setup.exe" href="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.18/DroidGuardian-0.4.18-setup.exe">Télécharger l'installateur Windows</a>
-            <p class="cta-version" data-setup-version>Version : 0.4.18</p>
+            <a class="cta cta-primary" data-setup-link data-fallback-version="0.4.19" data-fallback-setup="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.19/DroidGuardian-0.4.19-setup.exe" href="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.19/DroidGuardian-0.4.19-setup.exe">Télécharger l'installateur Windows</a>
+            <p class="cta-version" data-setup-version>Version : 0.4.19</p>
           </div>
         </div>
         <div class="hero-art">
@@ -44,16 +44,14 @@
 
       <section class="section" id="novidades">
         <div class="section-head">
-          <h2>Nouveautés de la version 0.4.18</h2>
+          <h2>Nouveautés de la version 0.4.19</h2>
         </div>
         <section class="panel">
           <ul>
-              <li>Analyse des fichiers APK enregistrés sur l'ordinateur, sans connecter le téléphone. Par câble USB, vous pouvez également analyser une seule application installée sur le téléphone ; cette analyse est partielle. Le programme réutilise l'analyse statique des APK pour accélérer les nouvelles vérifications. L'analyse complète de l'appareil se fait toujours par câble USB. Le programme signale des indices et ne remplace pas un antivirus.</li>
-              <li>Informations sur la protection et l'intensité du signal des réseaux Wi-Fi auxquels l'ordinateur et le téléphone sont connectés. Le programme affiche également la batterie et le stockage du téléphone. Une donnée indisponible ne signifie pas que l'appareil est sûr. À la fin de l'analyse, le programme vous rappelle de désactiver le débogage USB sur le téléphone.</li>
-              <li>Rapport à partager, dans lequel le numéro de série et le surnom de l'appareil ainsi que les noms des réseaux Wi-Fi sont masqués. Vous pouvez consulter un aperçu avant d'enregistrer. Vérifiez l'aperçu avant de partager : d'autres données, comme la liste des applications, peuvent encore permettre de vous identifier.</li>
-              <li>Verrouillage facultatif du Desktop avec Windows Hello. Cette option est désactivée par défaut. Le verrouillage contrôle l'accès par l'interface du programme et ne chiffre pas l'historique. Le Companion conserve, sous forme chiffrée, jusqu'à 20 rapports reçus de l'ordinateur.</li>
-              <li>Détection des fichiers en double lors des transferts et enregistrement des envois en attente pour les reprendre plus tard. À la réouverture du programme, aucun envoi ne reprend automatiquement. Les transferts, y compris ceux qui sont repris, exigent toujours un appairage et un canal chiffré et suivent les mêmes règles d'acceptation du lot.</li>
-              <li>Téléchargement et installation des mises à jour directement depuis le programme, qui vérifie la signature numérique de la mise à jour. Le téléchargement ne commence que lorsque vous le demandez, et le programme vous demande votre confirmation avant d'ouvrir l'installateur. Les utilisateurs de la version 0.4.17 ou d'une version antérieure doivent installer manuellement la version 0.4.18 depuis le site.</li>
+              <li>Sur la page Windows, vous pouvez activer séparément les options Surveiller les programmes et Surveiller le Registre Windows. DroidGuardian consigne l'installation, la mise à jour ou la désinstallation de programmes, ainsi que les modifications du Registre Windows. Ces deux options sont désactivées par défaut et ne sont activées qu'après votre confirmation. Pendant la surveillance, DroidGuardian se contente de lire ces informations. La surveillance fonctionne tant que DroidGuardian est ouvert ou présent dans la zone de notification. Vous pouvez également activer l'option Démarrer avec Windows, qui ouvre DroidGuardian dans la zone de notification lorsque vous ouvrez votre session Windows.</li>
+              <li>DroidGuardian lit toutes les zones accessibles du Registre Windows, y compris celles des autres utilisateurs dont les profils sont chargés. Ces zones peuvent contenir des données confidentielles. Une zone indisponible n'a pas été incluse dans la lecture. Cela ne signifie pas que l'ordinateur est sûr. Une modification ne confirme pas l'existence d'une menace. DroidGuardian signale des indices et ne remplace pas un antivirus.</li>
+              <li>La sauvegarde quotidienne du Registre Windows est activée par défaut et crée une sauvegarde par jour tant que la surveillance du Registre Windows est activée. Vous pouvez désactiver la sauvegarde quotidienne ou créer une sauvegarde manuelle. DroidGuardian enregistre l'historique et les sauvegardes sous forme chiffrée et les conserve uniquement sur cet ordinateur. Les sauvegardes contiennent uniquement les zones accessibles du Registre Windows. Elles dépendent du compte Windows utilisé pour les créer et peuvent ne pas s'ouvrir avec un autre compte ou sur un autre ordinateur. Vous pouvez vérifier l'intégrité des sauvegardes et les comparer. Après votre confirmation, vous pouvez également exporter une clé du Registre Windows provenant d'une sauvegarde vers un fichier .reg. Le fichier exporté n'est pas chiffré et peut contenir des données confidentielles. L'importation de ce fichier modifie le Registre Windows et peut endommager Windows. DroidGuardian ne restaure pas Windows automatiquement.</li>
+              <li>Pour désinstaller DroidGuardian, vous devez saisir un mot de passe de désinstallation de 8 à 128 caractères, défini lors de l'installation. Si vous effectuez une mise à jour depuis une version antérieure qui n'utilise pas encore ce mot de passe, l'installateur vous demandera également de le définir. Les mises à jour suivantes conservent le même mot de passe. Conservez le mot de passe dans un endroit sûr. Il est impossible de récupérer un mot de passe de désinstallation oublié.</li>
           </ul>
         </section>
       </section>
@@ -287,6 +285,7 @@
               <li>Examine les APK et compare les empreintes avec une base locale d'indicateurs</li>
               <li>Affiche les processus, la mémoire et les connexions tant que le téléphone est autorisé sur le câble</li>
               <li>Exporte des rapports HTML et PDF ; les données restent sur cet ordinateur</li>
+              <li>Surveillance facultative des programmes et du Registre Windows, avec sauvegarde quotidienne chiffrée du Registre Windows.</li>
           </ul>
         </section>
         <section class="panel">
@@ -313,7 +312,7 @@
           <ul>
               <li>Aide avec recherche et manuel</li>
               <li>Cinq langues</li>
-              <li>Installateur Windows avec raccourcis et désinstallation</li>
+              <li>Installateur Windows avec raccourcis et désinstallation protégée par mot de passe.</li>
               <li>Mise à jour depuis ce site et depuis la page des versions</li>
           </ul>
         </section>
@@ -326,7 +325,7 @@
         </div>
         <ol class="steps">
         <li>Téléchargez l'installateur le plus récent sur cette page ou sur la page des versions.</li>
-        <li>Ouvrez le fichier et terminez l'installation. Le programme crée des raccourcis et enregistre la désinstallation.</li>
+        <li>Ouvrez le fichier. Lorsque l'installateur vous le demande, définissez et confirmez un mot de passe de désinstallation de 8 à 128 caractères. Ensuite, terminez l'installation. L'installateur crée des raccourcis et enregistre la désinstallation.</li>
         <li>Sur le téléphone, activez le mode développeur et le débogage USB, puis branchez le câble. Autorisez cet ordinateur lorsque l'appareil le demande.</li>
         <li>Dans Connecter le téléphone, actualisez la liste et sélectionnez l'appareil autorisé.</li>
         <li>Ouvrez Analyser, lancez l'analyse, puis consultez Résultats.</li>
@@ -341,7 +340,7 @@
         <section class="panel">
           <ul>
           <li>Il n'utilise ni root, ni exploit, ni déverrouillage du bootloader.</li>
-          <li>Il ne capture pas les messages, l'écran, les identifiants ni le texte saisi.</li>
+          <li>Il ne capture pas les messages, l'écran ni le texte saisi. L'analyse du téléphone ne capture pas les identifiants. Si vous activez la surveillance du Registre Windows, les données enregistrées et les sauvegardes peuvent contenir des identifiants déjà stockés dans le Registre Windows.</li>
           <li>Il n'installe ni ne retire d'application sans votre confirmation.</li>
           <li>Il n'envoie pas le contenu de l'analyse à un service externe.</li>
           <li>Il ne traite pas une donnée indisponible comme sûre.</li>
@@ -355,7 +354,8 @@
           <h2>Confidentialité</h2>
         </div>
         <section class="panel"><p>L'analyse reste sur cet ordinateur. À l'ouverture, le programme télécharge la liste publique d'indicateurs et n'envoie pas les données de l'appareil. Le transfert de fichiers utilise seulement le réseau local : les fichiers vont directement entre les appareils appairés, chiffrés de bout en bout, sans serveur, cloud ni intermédiaire. Sans appairage, rien n'est enregistré. Le fichier n'entre qu'après l'acceptation du lot, par un canal chiffré, sauf si la personne qui reçoit a activé une durée ou un mot de passe qui dispensent de cette acceptation. Les installateurs et les programmes demandent toujours l'acceptation avant que le fichier soit enregistré.</p>
-          <p>Si vous activez la notification de nouvelle version, le programme consulte automatiquement le site public de DroidGuardian pour vérifier si une nouvelle version est disponible. Vous pouvez également effectuer cette vérification manuellement avec le bouton Vérifier maintenant. Dans les deux cas, le programme n'envoie pas de données de l'appareil.</p></section>
+          <p>Si vous activez la notification de nouvelle version, le programme consulte automatiquement le site public de DroidGuardian pour vérifier si une nouvelle version est disponible. Vous pouvez également effectuer cette vérification manuellement avec le bouton Vérifier maintenant. Dans les deux cas, le programme n'envoie pas de données de l'appareil.</p>
+          <p>Si vous activez la surveillance de Windows, DroidGuardian enregistrera l'historique et les sauvegardes sous forme chiffrée. Ces données restent uniquement sur cet ordinateur et y demeurent après la désinstallation. Le fichier .reg exporté n'est pas chiffré et peut contenir des données confidentielles.</p></section>
       </section>
 
       <section class="section">

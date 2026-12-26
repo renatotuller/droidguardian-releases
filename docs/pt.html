@@ -33,8 +33,8 @@
           <h1>DroidGuardian</h1>
           <p class="lead">O DroidGuardian analisa um celular Android pelo computador, por meio do cabo USB, e aponta indícios de risco em aplicativos, permissões e configurações. Aqui, o risco é o de um aplicativo ou de uma configuração do sistema expor dados, acompanhar o uso do aparelho ou enfraquecer a proteção do Android. Um indício merece revisão e não prova que o aparelho foi comprometido. O Companion, no celular, é opcional. A análise permanece neste computador, sem root, e não substitui um antivírus.</p>
           <div class="cta-row" data-setup-cta>
-            <a class="cta cta-primary" data-setup-link data-fallback-version="0.4.18" data-fallback-setup="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.18/DroidGuardian-0.4.18-setup.exe" href="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.18/DroidGuardian-0.4.18-setup.exe">Baixar instalador do Windows</a>
-            <p class="cta-version" data-setup-version>Versão: 0.4.18</p>
+            <a class="cta cta-primary" data-setup-link data-fallback-version="0.4.19" data-fallback-setup="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.19/DroidGuardian-0.4.19-setup.exe" href="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.19/DroidGuardian-0.4.19-setup.exe">Baixar instalador do Windows</a>
+            <p class="cta-version" data-setup-version>Versão: 0.4.19</p>
           </div>
         </div>
         <div class="hero-art">
@@ -44,16 +44,14 @@
 
       <section class="section" id="novidades">
         <div class="section-head">
-          <h2>Novidades da versão 0.4.18</h2>
+          <h2>Novidades da versão 0.4.19</h2>
         </div>
         <section class="panel">
           <ul>
-              <li>Análise de arquivos APK salvos no computador, sem conectar o celular. Pelo cabo USB, você também pode analisar um único aplicativo instalado no celular; essa análise é parcial. O programa reutiliza a análise estática de APKs para acelerar novas verificações. A análise completa do aparelho continua pelo cabo USB. O programa aponta indícios e não substitui um antivírus.</li>
-              <li>Informações sobre a proteção e a intensidade do sinal do Wi-Fi conectado no computador e no celular. O programa também mostra a bateria e o armazenamento do celular. Dado indisponível não significa que o aparelho esteja seguro. Ao terminar a análise, o programa lembra você de desativar a depuração USB no celular.</li>
-              <li>Relatório para compartilhamento, com o número de série, o apelido do aparelho e os nomes das redes Wi-Fi ocultados. Você pode ver uma prévia antes de salvar. Confira a prévia antes de compartilhar: outros dados, como a lista de aplicativos, ainda podem identificar você.</li>
-              <li>Bloqueio opcional do Desktop com Windows Hello. Essa opção vem desligada por padrão. O bloqueio controla o acesso pela interface do programa e não cifra o histórico. O Companion guarda, de forma cifrada, até 20 relatórios recebidos do computador.</li>
-              <li>Detecção de arquivos duplicados nas transferências e salvamento de envios pendentes para retomar depois. Ao reabrir o programa, nenhum envio é retomado automaticamente. As transferências, inclusive as retomadas, continuam exigindo pareamento e canal cifrado e seguem as mesmas regras de aceite da leva.</li>
-              <li>Download e instalação de atualizações pelo próprio programa, que verifica a assinatura digital da atualização. O download só começa quando você pede, e o programa pede sua confirmação antes de abrir o instalador. Quem usa a versão 0.4.17 ou anterior precisa instalar a 0.4.18 manualmente pelo site.</li>
+              <li>Na página Windows, você pode ativar separadamente as opções Monitorar programas e Monitorar o Registro do Windows. O DroidGuardian registra quando programas são instalados, atualizados ou desinstalados e quando o Registro do Windows muda. As duas opções vêm desativadas e só são ativadas após a sua confirmação. Durante o monitoramento, o DroidGuardian apenas lê essas informações. O monitoramento funciona enquanto o DroidGuardian estiver aberto ou na área de notificação. Você também pode ativar a opção Iniciar com o Windows, que abre o DroidGuardian na área de notificação quando você entra no Windows.</li>
+              <li>O DroidGuardian lê todas as áreas acessíveis do Registro do Windows, inclusive as de outros usuários cujos perfis estejam carregados. Essas áreas podem conter dados confidenciais. Uma área indisponível não foi incluída na leitura. Isso não significa que o computador esteja seguro. Uma alteração não confirma uma ameaça. O DroidGuardian aponta indícios e não substitui um antivírus.</li>
+              <li>O backup diário do Registro do Windows vem ativado por padrão e cria um backup por dia enquanto o monitoramento do Registro do Windows estiver ativado. Você pode desativar o backup diário ou criar um backup manual. O DroidGuardian salva o histórico e os backups criptografados e os mantém somente neste computador. Os backups contêm somente as áreas acessíveis do Registro do Windows. Eles dependem da conta do Windows usada para criá-los e podem não abrir em outra conta ou em outro computador. Você pode verificar a integridade dos backups e compará-los. Após a sua confirmação, você também pode exportar de um backup uma chave do Registro do Windows para um arquivo .reg. O arquivo exportado não é criptografado e pode conter dados confidenciais. Importar esse arquivo altera o Registro do Windows e pode danificar o Windows. O DroidGuardian não restaura o Windows automaticamente.</li>
+              <li>Para desinstalar o DroidGuardian, é preciso informar uma senha de desinstalação de 8 a 128 caracteres, definida durante a instalação. Se você atualizar de uma versão anterior que ainda não tem essa senha, o instalador também pedirá que você a defina. As atualizações seguintes mantêm a mesma senha. Guarde a senha em um lugar seguro. Não é possível recuperar uma senha de desinstalação esquecida.</li>
           </ul>
         </section>
       </section>
@@ -287,6 +285,7 @@
               <li>Examina APKs e compara hashes com uma base local de indicadores.</li>
               <li>Mostra processos, memória e conexões enquanto o celular está autorizado no cabo.</li>
               <li>Exporta relatório HTML e PDF. Os dados ficam neste computador.</li>
+              <li>Monitoramento opcional de programas e do Registro do Windows, com backup diário criptografado do Registro do Windows.</li>
           </ul>
         </section>
         <section class="panel">
@@ -313,7 +312,7 @@
           <ul>
               <li>Ajuda com busca e manual.</li>
               <li>Cinco idiomas.</li>
-              <li>Instalador do Windows com atalhos e desinstalação.</li>
+              <li>Instalador do Windows com atalhos e desinstalação protegida por senha.</li>
               <li>Atualização pelo site e pela página de versões.</li>
           </ul>
         </section>
@@ -326,7 +325,7 @@
         </div>
         <ol class="steps">
         <li>Baixe o instalador mais recente nesta página ou na página de versões.</li>
-        <li>Abra o arquivo e conclua a instalação. O programa cria atalhos e registra a desinstalação.</li>
+        <li>Abra o arquivo. Quando o instalador pedir, defina e confirme uma senha de desinstalação de 8 a 128 caracteres. Depois, conclua a instalação. O instalador cria atalhos e registra a desinstalação.</li>
         <li>No celular, ative o modo desenvolvedor, ligue a depuração USB e conecte o cabo. Autorize este computador quando o celular pedir.</li>
         <li>Em Conectar celular, atualize a lista e selecione o aparelho autorizado.</li>
         <li>Abra Analisar, inicie a análise e depois veja Resultados.</li>
@@ -341,7 +340,7 @@
         <section class="panel">
           <ul>
           <li>Não usa root, exploit nem desbloqueio de bootloader.</li>
-          <li>Não captura mensagens, tela, credenciais nem o que é digitado.</li>
+          <li>Não captura mensagens, tela nem o que é digitado. A análise do celular não captura credenciais. Se você ativar o monitoramento do Registro do Windows, os dados salvos e os backups poderão conter credenciais já armazenadas no Registro do Windows.</li>
           <li>Não instala nem remove aplicativos sem a sua confirmação.</li>
           <li>Não envia o conteúdo da análise para um serviço externo.</li>
           <li>Não trata dado indisponível como seguro.</li>
@@ -355,7 +354,8 @@
           <h2>Privacidade</h2>
         </div>
         <section class="panel"><p>A análise permanece neste computador. Ao abrir o programa, ele baixa a lista pública de indicadores e não envia dados do aparelho. A transferência de arquivos usa só a rede local: os arquivos vão direto entre aparelhos pareados, cifrados de ponta a ponta, sem servidor, nuvem nem intermediário. Sem pareamento, nada é gravado. O arquivo só entra depois do aceite da leva, em canal cifrado, salvo quando quem recebe ligou prazo ou senha que dispensam esse aceite. Instaladores e programas sempre perguntam antes de gravar.</p>
-          <p>Se você ativar o aviso de nova versão, o programa consulta automaticamente o site público do DroidGuardian para verificar se há uma nova versão. Você também pode fazer essa consulta manualmente com o botão Verificar agora. Em ambos os casos, o programa não envia dados do aparelho.</p></section>
+          <p>Se você ativar o aviso de nova versão, o programa consulta automaticamente o site público do DroidGuardian para verificar se há uma nova versão. Você também pode fazer essa consulta manualmente com o botão Verificar agora. Em ambos os casos, o programa não envia dados do aparelho.</p>
+          <p>Se você ativar o monitoramento do Windows, o DroidGuardian salvará o histórico e os backups criptografados. Esses dados ficam somente neste computador e permanecem nele após a desinstalação. O arquivo .reg exportado não é criptografado e pode conter dados confidenciais.</p></section>
       </section>
 
       <section class="section">

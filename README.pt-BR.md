@@ -22,12 +22,12 @@ O DroidGuardian analisa um celular Android pelo computador, por meio do cabo USB
 
 Baixe o instalador mais recente em **[Releases](https://github.com/renatotuller/droidguardian-releases/releases/latest)**.
 
-Versão atual: **0.4.18**.
+Versão atual: **0.4.19**.
 
 ## Instalação
 
-1. Baixe `DroidGuardian-0.4.18-setup.exe`.
-2. Abra o arquivo e conclua a instalação. O programa cria atalhos e registra a desinstalação.
+1. Baixe `DroidGuardian-0.4.19-setup.exe`.
+2. Abra o arquivo. Quando o instalador pedir, defina e confirme uma senha de desinstalação de 8 a 128 caracteres. Depois, conclua a instalação. O instalador cria atalhos e registra a desinstalação.
 3. No celular, ative o modo desenvolvedor, ligue a depuração USB e conecte o cabo. Autorize este computador quando o celular pedir.
 4. Em Conectar celular, atualize a lista e selecione o aparelho autorizado.
 5. O Companion é opcional. Instale, atualize ou remova só pela tela Conectar celular, com confirmação.
@@ -44,6 +44,10 @@ As capturas do site mostram o programa no Windows e o Companion no Android. O no
 - Na página Rede, compara o Wi-Fi do computador com o do celular. Dado indisponível não confirma que as redes sejam iguais nem que o aparelho esteja seguro.
 - Exporta relatório HTML e PDF. Os dados da análise permanecem neste computador.
 - Troca arquivos direto com outros aparelhos que usam o DroidGuardian na mesma rede Wi-Fi, sem servidor, nuvem nem intermediário. A cópia segue cifrada de ponta a ponta, depois do pareamento e do aceite da leva.
+- Na página Windows, você pode ativar separadamente as opções Monitorar programas e Monitorar o Registro do Windows. O DroidGuardian registra quando programas são instalados, atualizados ou desinstalados e quando o Registro do Windows muda. As duas opções vêm desativadas e só são ativadas após a sua confirmação. Durante o monitoramento, o DroidGuardian apenas lê essas informações. O monitoramento funciona enquanto o DroidGuardian estiver aberto ou na área de notificação. Você também pode ativar a opção Iniciar com o Windows, que abre o DroidGuardian na área de notificação quando você entra no Windows.
+- O DroidGuardian lê todas as áreas acessíveis do Registro do Windows, inclusive as de outros usuários cujos perfis estejam carregados. Essas áreas podem conter dados confidenciais. Uma área indisponível não foi incluída na leitura. Isso não significa que o computador esteja seguro. Uma alteração não confirma uma ameaça. O DroidGuardian aponta indícios e não substitui um antivírus.
+- O backup diário do Registro do Windows vem ativado por padrão e cria um backup por dia enquanto o monitoramento do Registro do Windows estiver ativado. Você pode desativar o backup diário ou criar um backup manual. O DroidGuardian salva o histórico e os backups criptografados e os mantém somente neste computador. Os backups contêm somente as áreas acessíveis do Registro do Windows. Eles dependem da conta do Windows usada para criá-los e podem não abrir em outra conta ou em outro computador. Você pode verificar a integridade dos backups e compará-los. Após a sua confirmação, você também pode exportar de um backup uma chave do Registro do Windows para um arquivo .reg. O arquivo exportado não é criptografado e pode conter dados confidenciais. Importar esse arquivo altera o Registro do Windows e pode danificar o Windows. O DroidGuardian não restaura o Windows automaticamente.
+- Para desinstalar o DroidGuardian, é preciso informar uma senha de desinstalação de 8 a 128 caracteres, definida durante a instalação. Se você atualizar de uma versão anterior que ainda não tem essa senha, o instalador também pedirá que você a defina. As atualizações seguintes mantêm a mesma senha. Guarde a senha em um lugar seguro. Não é possível recuperar uma senha de desinstalação esquecida.
 
 ## Por que a depuração USB
 
@@ -56,7 +60,7 @@ Os arquivos saem de um aparelho e chegam ao outro na mesma rede, sem passar por 
 ## O que o programa não faz
 
 - Não usa root, exploit nem desbloqueio de bootloader.
-- Não captura mensagens, tela, credenciais nem o que é digitado.
+- Não captura mensagens, tela nem o que é digitado. A análise do celular não captura credenciais. Se você ativar o monitoramento do Registro do Windows, os dados salvos e os backups poderão conter credenciais já armazenadas no Registro do Windows.
 - Não instala nem remove aplicativos sem a sua confirmação.
 - Não envia o conteúdo da análise para um serviço externo.
 - Não trata dado indisponível como seguro.
