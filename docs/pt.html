@@ -38,8 +38,8 @@
           </div>
           <p class="lead hero-note">Um indício merece revisão e não prova que o celular ou o computador foi comprometido. A análise permanece neste computador, sem root. O DroidGuardian não substitui um antivírus.</p>
           <div class="cta-row" data-setup-cta>
-            <a class="cta cta-primary" data-setup-link data-fallback-version="0.4.21" data-fallback-setup="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.21/DroidGuardian-0.4.21-setup.exe" href="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.21/DroidGuardian-0.4.21-setup.exe">Baixar instalador do Windows</a>
-            <p class="cta-version" data-setup-version>Versão: 0.4.21</p>
+            <a class="cta cta-primary" data-setup-link data-fallback-version="0.4.22" data-fallback-setup="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.22/DroidGuardian-0.4.22-setup.exe" href="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.22/DroidGuardian-0.4.22-setup.exe">Baixar instalador do Windows</a>
+            <p class="cta-version" data-setup-version>Versão: 0.4.22</p>
           </div>
         </div>
         <div class="hero-art">
@@ -49,10 +49,11 @@
 
       <section class="section" id="novidades">
         <div class="section-head">
-          <h2>Novidades da versão 0.4.21</h2>
+          <h2>Novidades da versão 0.4.22</h2>
         </div>
         <section class="panel">
           <ul>
+              <li>Correção do erro que impedia o instalador do Windows de salvar a senha de desinstalação. Nas versões anteriores, esse erro deixava dados incompletos e bloqueava novas tentativas. Após essa falha, o instalador permite definir a senha novamente somente na instalação manual interativa, desde que restem apenas os dados incompletos desse erro e não haja indícios de uma proteção de desinstalação já instalada. As senhas de desinstalação já salvas são preservadas.</li>
               <li>Correção do erro que interrompia a instalação da versão 0.4.20 em alguns computadores com Windows, mesmo como administrador, e exibia um aviso incorreto de que outra operação de proteção de desinstalação estava em andamento.</li>
               <li>Na página Windows, você pode ativar separadamente as opções Monitorar programas e Monitorar o Registro do Windows. O DroidGuardian registra quando programas são instalados, atualizados ou desinstalados e quando o Registro do Windows muda. As duas opções vêm desativadas e só são ativadas após a sua confirmação. Durante o monitoramento, o DroidGuardian apenas lê essas informações. Na versão instalada, o serviço DroidGuardian Monitor continua o monitoramento com o aplicativo fechado. Você também pode ativar a opção Iniciar com o Windows, que abre o DroidGuardian na área de notificação quando você entra no Windows.</li>
               <li>Durante o monitoramento, o serviço DroidGuardian Monitor lê as áreas acessíveis do Registro do computador e da conta do Windows associada ao serviço. Essas áreas podem conter dados confidenciais. Uma área indisponível não foi incluída na leitura. Isso não significa que o computador esteja seguro. Uma alteração não confirma uma ameaça. O DroidGuardian aponta indícios e não substitui um antivírus.</li>

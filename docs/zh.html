@@ -38,8 +38,8 @@
           </div>
           <p class="lead hero-note">发现迹象时应进行复核，但这并不能证明手机或计算机已被入侵。分析保留在这台计算机上，不使用 root。DroidGuardian 不能替代杀毒软件。</p>
           <div class="cta-row" data-setup-cta>
-            <a class="cta cta-primary" data-setup-link data-fallback-version="0.4.21" data-fallback-setup="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.21/DroidGuardian-0.4.21-setup.exe" href="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.21/DroidGuardian-0.4.21-setup.exe">下载 Windows 安装程序</a>
-            <p class="cta-version" data-setup-version>版本：0.4.21</p>
+            <a class="cta cta-primary" data-setup-link data-fallback-version="0.4.22" data-fallback-setup="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.22/DroidGuardian-0.4.22-setup.exe" href="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.22/DroidGuardian-0.4.22-setup.exe">下载 Windows 安装程序</a>
+            <p class="cta-version" data-setup-version>版本：0.4.22</p>
           </div>
         </div>
         <div class="hero-art">
@@ -49,10 +49,11 @@
 
       <section class="section" id="novidades">
         <div class="section-head">
-          <h2>0.4.21 版本新功能</h2>
+          <h2>0.4.22 版本新功能</h2>
         </div>
         <section class="panel">
           <ul>
+              <li>修复了导致 Windows 安装程序无法保存卸载密码的错误。在以前的版本中，此错误会留下不完整的数据，并阻止重试。发生此故障后，只有在手动交互式安装期间，安装程序才允许重新设置密码，前提是仅剩此错误留下的不完整数据，并且没有任何迹象表明已安装卸载保护。已保存的卸载密码将予以保留。</li>
               <li>修复了以下错误：在某些 Windows 计算机上，即使以管理员身份安装 0.4.20 版本，安装也会中断，并错误地显示警告，提示另一项卸载保护操作正在进行。</li>
               <li>在“Windows”页面中，您可以分别启用“监控程序”和“监控 Windows 注册表”选项。DroidGuardian 会记录程序何时被安装、更新或卸载，以及 Windows 注册表何时发生变化。这两个选项默认停用，只有在您确认后才会启用。监控期间，DroidGuardian 只读取这些信息。在已安装版本中，应用关闭时，DroidGuardian Monitor 服务会继续监控。您还可以启用“随 Windows 启动”选项，该选项会在您登录 Windows 时于通知区域中打开 DroidGuardian。</li>
               <li>监控期间，DroidGuardian Monitor 服务会读取计算机注册表中可访问的区域，以及与该服务关联的 Windows 账户的注册表中可访问的区域。这些区域可能包含机密数据。不可用的区域未被纳入读取范围。这并不表示计算机是安全的。一次更改并不能确认存在威胁。DroidGuardian 只指出迹象，不能替代杀毒软件。</li>

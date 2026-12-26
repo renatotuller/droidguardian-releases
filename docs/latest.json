@@ -1,10 +1,10 @@
 {
-    "version":  "0.4.21",
-    "tag":  "v0.4.21",
-    "setup":  "https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.21/DroidGuardian-0.4.21-setup.exe",
+    "version":  "0.4.22",
+    "tag":  "v0.4.22",
+    "setup":  "https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.22/DroidGuardian-0.4.22-setup.exe",
     "signed":  {
                    "algorithm":  "ES256",
-                   "payload":  "eyJzY2hlbWEiOjEsInByb2R1Y3QiOiJEcm9pZEd1YXJkaWFuIiwicGxhdGZvcm0iOiJ3aW5kb3dzLXg2NCIsInZlcnNpb24iOiIwLjQuMjEiLCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vcmVuYXRvdHVsbGVyL2Ryb2lkZ3VhcmRpYW4tcmVsZWFzZXMvcmVsZWFzZXMvZG93bmxvYWQvdjAuNC4yMS9Ecm9pZEd1YXJkaWFuLTAuNC4yMS1zZXR1cC5leGUiLCJzaXplIjoyOTY5Nzg3Miwic2hhMjU2IjoiNWZlYjVhNzE1NmMzYjhjODczZTc3ZTg5NDY5ZDAwMjhmZTZiMDhiNjhlOWVlNWE4ZjdkNDI5MzBiMDhlYjM3YyJ9",
-                   "signature":  "lDNFMRDe107xoz3CPfgV3RVLswy/mx9xj2qaexg3q6aStw4MySWdLCTxRi12OSCmrYrHg7+XY+FD4nEEtoTa9A=="
+                   "payload":  "eyJzY2hlbWEiOjEsInByb2R1Y3QiOiJEcm9pZEd1YXJkaWFuIiwicGxhdGZvcm0iOiJ3aW5kb3dzLXg2NCIsInZlcnNpb24iOiIwLjQuMjIiLCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vcmVuYXRvdHVsbGVyL2Ryb2lkZ3VhcmRpYW4tcmVsZWFzZXMvcmVsZWFzZXMvZG93bmxvYWQvdjAuNC4yMi9Ecm9pZEd1YXJkaWFuLTAuNC4yMi1zZXR1cC5leGUiLCJzaXplIjoyOTY5OTk2MSwic2hhMjU2IjoiYmJkMzdiNTBlMzM3NTNjZjdjOGYzNTZkOTI5MWI1YzA5OWU1MDI4YzNkOTA2YTEzNmRmZGUxYzk0OWNiYzBjZSJ9",
+                   "signature":  "Rd+W3bMAWzB8ZOjdZvmL0fCu6L3tZgnS89w032ogPdqpcLebEYPvFUNYFz8tauq7/evz3C5ElsKik8Mig9eeKg=="
                }
 }
