@@ -38,8 +38,8 @@
           </div>
           <p class="lead hero-note">An indication deserves review and does not prove that the phone or the computer was compromised. The analysis stays on this computer and does not use root. DroidGuardian does not replace antivirus software.</p>
           <div class="cta-row" data-setup-cta>
-            <a class="cta cta-primary" data-setup-link data-fallback-version="0.4.20" data-fallback-setup="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.20/DroidGuardian-0.4.20-setup.exe" href="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.20/DroidGuardian-0.4.20-setup.exe">Download the Windows installer</a>
-            <p class="cta-version" data-setup-version>Version: 0.4.20</p>
+            <a class="cta cta-primary" data-setup-link data-fallback-version="0.4.21" data-fallback-setup="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.21/DroidGuardian-0.4.21-setup.exe" href="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.21/DroidGuardian-0.4.21-setup.exe">Download the Windows installer</a>
+            <p class="cta-version" data-setup-version>Version: 0.4.21</p>
           </div>
         </div>
         <div class="hero-art">
@@ -49,10 +49,11 @@
 
       <section class="section" id="novidades">
         <div class="section-head">
-          <h2>What’s new in version 0.4.20</h2>
+          <h2>What’s new in version 0.4.21</h2>
         </div>
         <section class="panel">
           <ul>
+              <li>Fixed an error that stopped the installation of version 0.4.20 on some Windows computers, even when running as administrator, and displayed an incorrect warning that another uninstall protection operation was in progress.</li>
               <li>On the Windows page, you can turn on Monitor programs and Monitor the Windows Registry separately. DroidGuardian records when programs are installed, updated, or uninstalled and when the Windows Registry changes. Both options are turned off by default and are turned on only after you confirm. During monitoring, DroidGuardian only reads this information. In the installed version, the DroidGuardian Monitor service continues monitoring when the application is closed. You can also turn on Start with Windows, which opens DroidGuardian in the notification area when you sign in to Windows.</li>
               <li>During monitoring, the DroidGuardian Monitor service reads the accessible Registry areas of the computer and of the Windows account associated with the service. These areas may contain confidential data. An unavailable area was not read. This does not mean the computer is safe. A change does not confirm a threat. DroidGuardian points to indications and does not replace an antivirus.</li>
               <li>Daily backup of the Windows Registry is turned on by default and creates one backup per day while Monitor the Windows Registry is turned on. You can turn off Daily backup or create a manual backup. In the installed version, you must enter the uninstall password to turn off Daily backup. DroidGuardian saves the history and backups in encrypted form and keeps them only on this computer. Backups contain only the accessible areas of the Windows Registry. In the installed version, once the account is associated, the service stores this data, and only the associated account can access it through the application. Backups stored by the service cannot be opened on another computer. You can verify the integrity of backups and compare them. After you confirm, you can also export a Windows Registry key from a backup to a .reg file. The exported file is not encrypted and may contain confidential data. Importing this file changes the Windows Registry and may damage Windows. DroidGuardian does not restore Windows automatically.</li>

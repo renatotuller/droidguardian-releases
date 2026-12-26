@@ -38,8 +38,8 @@
           </div>
           <p class="lead hero-note">Un indice mérite un examen et ne prouve pas que le téléphone ou l'ordinateur a été compromis. L'analyse reste sur cet ordinateur, sans root. DroidGuardian ne remplace pas un antivirus.</p>
           <div class="cta-row" data-setup-cta>
-            <a class="cta cta-primary" data-setup-link data-fallback-version="0.4.20" data-fallback-setup="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.20/DroidGuardian-0.4.20-setup.exe" href="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.20/DroidGuardian-0.4.20-setup.exe">Télécharger l'installateur Windows</a>
-            <p class="cta-version" data-setup-version>Version : 0.4.20</p>
+            <a class="cta cta-primary" data-setup-link data-fallback-version="0.4.21" data-fallback-setup="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.21/DroidGuardian-0.4.21-setup.exe" href="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.21/DroidGuardian-0.4.21-setup.exe">Télécharger l'installateur Windows</a>
+            <p class="cta-version" data-setup-version>Version : 0.4.21</p>
           </div>
         </div>
         <div class="hero-art">
@@ -49,10 +49,11 @@
 
       <section class="section" id="novidades">
         <div class="section-head">
-          <h2>Nouveautés de la version 0.4.20</h2>
+          <h2>Nouveautés de la version 0.4.21</h2>
         </div>
         <section class="panel">
           <ul>
+              <li>Correction de l'erreur qui interrompait l'installation de la version 0.4.20 sur certains ordinateurs Windows, même en tant qu'administrateur, et affichait un avertissement incorrect indiquant qu'une autre opération de protection contre la désinstallation était en cours.</li>
               <li>Sur la page Windows, vous pouvez activer séparément les options Surveiller les programmes et Surveiller le Registre Windows. DroidGuardian consigne l'installation, la mise à jour ou la désinstallation de programmes, ainsi que les modifications du Registre Windows. Ces deux options sont désactivées par défaut et ne sont activées qu'après votre confirmation. Pendant la surveillance, DroidGuardian se contente de lire ces informations. Dans la version installée, le service DroidGuardian Monitor poursuit la surveillance lorsque l'application est fermée. Vous pouvez également activer l'option Démarrer avec Windows, qui ouvre DroidGuardian dans la zone de notification lorsque vous ouvrez votre session Windows.</li>
               <li>Pendant la surveillance, le service DroidGuardian Monitor lit les zones accessibles du Registre de l'ordinateur et du compte Windows associé au service. Ces zones peuvent contenir des données confidentielles. Une zone indisponible n'a pas été incluse dans la lecture. Cela ne signifie pas que l'ordinateur est sûr. Une modification ne confirme pas l'existence d'une menace. DroidGuardian signale des indices et ne remplace pas un antivirus.</li>
               <li>La sauvegarde quotidienne du Registre Windows est activée par défaut et crée une sauvegarde par jour tant que la surveillance du Registre Windows est activée. Vous pouvez désactiver la sauvegarde quotidienne ou créer une sauvegarde manuelle. Dans la version installée, vous devez saisir le mot de passe de désinstallation pour désactiver la sauvegarde quotidienne. DroidGuardian enregistre l'historique et les sauvegardes sous forme chiffrée et les conserve uniquement sur cet ordinateur. Les sauvegardes contiennent uniquement les zones accessibles du Registre Windows. Dans la version installée, une fois le compte associé, le service conserve ces données et seul le compte associé peut y accéder depuis l'application. Les sauvegardes conservées par le service ne peuvent pas être ouvertes sur un autre ordinateur. Vous pouvez vérifier l'intégrité des sauvegardes et les comparer. Après votre confirmation, vous pouvez également exporter une clé du Registre Windows provenant d'une sauvegarde vers un fichier .reg. Le fichier exporté n'est pas chiffré et peut contenir des données confidentielles. L'importation de ce fichier modifie le Registre Windows et peut endommager Windows. DroidGuardian ne restaure pas Windows automatiquement.</li>
