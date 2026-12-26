@@ -33,8 +33,8 @@
           <h1>DroidGuardian</h1>
           <p class="lead">DroidGuardian inspects an Android phone from the computer over a USB cable and points to risk indications in apps, permissions, and settings. Here, risk means that an app or a system setting exposes data, tracks how the phone is used, or weakens Android’s protection. An indication deserves review and does not prove that the phone was compromised. Companion, on the phone, is optional. The analysis stays on this computer, does not use root, and does not replace antivirus software.</p>
           <div class="cta-row" data-setup-cta>
-            <a class="cta cta-primary" data-setup-link data-fallback-version="0.4.17" data-fallback-setup="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.17/DroidGuardian-0.4.17-setup.exe" href="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.17/DroidGuardian-0.4.17-setup.exe">Download the Windows installer</a>
-            <p class="cta-version" data-setup-version>Version: 0.4.17</p>
+            <a class="cta cta-primary" data-setup-link data-fallback-version="0.4.18" data-fallback-setup="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.18/DroidGuardian-0.4.18-setup.exe" href="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.18/DroidGuardian-0.4.18-setup.exe">Download the Windows installer</a>
+            <p class="cta-version" data-setup-version>Version: 0.4.18</p>
           </div>
         </div>
         <div class="hero-art">
@@ -44,16 +44,16 @@
 
       <section class="section" id="novidades">
         <div class="section-head">
-          <h2>What’s new in version 0.4.17</h2>
+          <h2>What’s new in version 0.4.18</h2>
         </div>
         <section class="panel">
           <ul>
-              <li>Guided review of indications, with separate notes for each device. Panel showing permissions by type.</li>
-              <li>Password-protected history backup and restoration of your history from that backup. Without the password, the backup cannot be recovered. Optional automatic deletion of old analyses.</li>
-              <li>The program indicates when Wi-Fi networks on different bands are probably the same network. This indication does not confirm that the devices are connected to the same router or that the network is safe. You can also associate networks manually.</li>
-              <li>Transfer queue. Queued transfers still require pairing and an end-to-end encrypted channel and follow the same rules for acceptance of the batch.</li>
-              <li>Optional weekly or monthly analysis reminder in Companion. The reminder only shows a notification and does not start an analysis.</li>
-              <li>Optional new version notifications, turned off by default.</li>
+              <li>Analysis of APK files saved on the computer, without connecting the phone. Over the USB cable, you can also analyze a single app installed on the phone; this analysis is partial. The program reuses static analysis of APKs to speed up new checks. The full analysis of the device still requires the USB cable. The program points to indications and does not replace antivirus software.</li>
+              <li>Information about the protection and signal strength of the Wi-Fi networks connected on the computer and on the phone. The program also shows the phone’s battery and storage information. Unavailable data does not mean the device is safe. When the analysis finishes, the program reminds you to turn off USB debugging on the phone.</li>
+              <li>Shareable report, with the device serial number, device nickname, and Wi-Fi network names hidden. You can view a preview before saving. Review the preview before sharing: other data, such as the app list, may still identify you.</li>
+              <li>Optional Windows Hello lock for Desktop. This option is turned off by default. The lock controls access through the program’s interface and does not encrypt the history. Companion stores up to 20 reports received from the computer in encrypted form.</li>
+              <li>Detection of duplicate files during transfers, and saving of pending transfers so you can resume them later. When you reopen the program, no transfer resumes automatically. Transfers, including resumed transfers, still require pairing and an encrypted channel and follow the same rules for acceptance of the batch.</li>
+              <li>Download and installation of updates within the program itself, which verifies the update’s digital signature. The download starts only when you request it, and the program asks for your confirmation before opening the installer. If you use version 0.4.17 or earlier, you need to install 0.4.18 manually from the website.</li>
           </ul>
         </section>
       </section>
