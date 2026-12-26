@@ -8,7 +8,7 @@
     <meta name="description" content="DroidGuardian inspects Android phones and monitors your Windows computer. On Android, the analysis is performed over a USB cable and points to risk indications in apps, permissions, and settings. On Windows, optional monitoring records changes to installed programs and to the Windows Registry, and DroidGuardian creates encrypted backups of that Registry." />
     <title>DroidGuardian — diagnostics for Android and Windows</title>
     <link rel="icon" href="media/favicon.ico" />
-    <link rel="stylesheet" href="site.css?v=20261226-3" />
+    <link rel="stylesheet" href="site.css?v=20261226-4" />
   </head>
   <body>
     <header class="topbar">
@@ -31,10 +31,10 @@
         <div>
           <p class="kicker">Android and Windows diagnostics</p>
           <h1>DroidGuardian</h1>
-          <p class="lead hero-intro">DroidGuardian inspects Android phones and monitors your Windows computer.</p>
+          <p class="lead hero-intro">DroidGuardian inspects Android phones, monitors your Windows computer, and transfers files between devices on the same Wi-Fi network.</p>
           <div class="hero-platforms">
-            <div><h2>Android</h2><p>DroidGuardian inspects the phone from the computer over a USB cable and points to risk indications in apps, permissions, and settings. These indications include data exposure, tracking of device use, and weakening of Android’s protection. Companion, on the phone, is optional.</p></div>
-            <div><h2>Windows</h2><p>When you turn on monitoring, DroidGuardian records program installations, updates, and uninstallations, as well as changes to the Windows Registry. It also creates encrypted backups of the Windows Registry. In the installed version, a service keeps monitoring running even when the application is closed.</p></div>
+            <div><h2>Android</h2><p>DroidGuardian inspects the phone from the computer over a USB cable and points to risk indications in apps, permissions, and settings. These indications include data exposure, tracking of device use, and weakening of Android’s protection. Companion, on the phone, is optional.</p><div class="hero-transfer"><h3><a href="#transferencia">File transfer</a></h3><p>With Companion, you can also send and receive files and folders over Wi-Fi, directly between paired devices, through an encrypted channel. In ordinary use, the receiver accepts each batch.</p></div></div>
+            <div><h2>Windows</h2><p>When you turn on monitoring, DroidGuardian records program installations, updates, and uninstallations, as well as changes to the Windows Registry. It also creates encrypted backups of the Windows Registry. In the installed version, a service keeps monitoring running even when the application is closed.</p><div class="hero-transfer"><h3><a href="#transferencia">File transfer</a></h3><p>You can also send and receive files and folders over Wi-Fi, directly between paired devices, through an encrypted channel. In ordinary use, the receiver accepts each batch.</p></div></div>
           </div>
           <p class="lead hero-note">An indication deserves review and does not prove that the phone or the computer was compromised. The analysis stays on this computer and does not use root. DroidGuardian does not replace antivirus software.</p>
           <div class="cta-row" data-setup-cta>
@@ -177,7 +177,7 @@
         </section>
       </section>
 
-      <section class="section">
+      <section class="section" id="transferencia">
         <div class="section-head">
           <h2>File transfer between devices, encrypted end to end</h2>
           <p class="section-lead">Files leave one device running DroidGuardian and arrive on the other device on the same network. There is no server, cloud, or other intermediary on the path.</p>

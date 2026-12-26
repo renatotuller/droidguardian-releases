@@ -8,7 +8,7 @@
     <meta name="description" content="DroidGuardian analyse les téléphones Android et surveille l'ordinateur sous Windows. Sur Android, l'analyse se fait par câble USB et signale des indices de risque dans les applications, les autorisations et les réglages. Sous Windows, la surveillance facultative enregistre les changements liés aux programmes installés et les modifications du Registre Windows, et DroidGuardian crée des sauvegardes chiffrées de ce Registre." />
     <title>DroidGuardian — diagnostic pour Android et Windows</title>
     <link rel="icon" href="media/favicon.ico" />
-    <link rel="stylesheet" href="site.css?v=20261226-3" />
+    <link rel="stylesheet" href="site.css?v=20261226-4" />
   </head>
   <body>
     <header class="topbar">
@@ -31,10 +31,10 @@
         <div>
           <p class="kicker">Diagnostic Android et Windows</p>
           <h1>DroidGuardian</h1>
-          <p class="lead hero-intro">DroidGuardian analyse les téléphones Android et surveille l'ordinateur sous Windows.</p>
+          <p class="lead hero-intro">DroidGuardian analyse les téléphones Android, surveille l'ordinateur sous Windows et transfère des fichiers entre appareils connectés au même réseau Wi-Fi.</p>
           <div class="hero-platforms">
-            <div><h2>Android</h2><p>DroidGuardian analyse le téléphone depuis l'ordinateur, par câble USB, et signale des indices de risque dans les applications, les autorisations et les réglages. Ces indices concernent notamment l'exposition de données, le suivi de l'utilisation de l'appareil et l'affaiblissement de la protection d'Android. Le Companion, sur le téléphone, est facultatif.</p></div>
-            <div><h2>Windows</h2><p>Lorsque vous activez la surveillance, DroidGuardian enregistre l'installation, la mise à jour et la désinstallation de programmes, ainsi que les modifications du Registre Windows. Il crée également des sauvegardes chiffrées du Registre Windows. Dans la version installée, un service maintient la surveillance en fonctionnement même lorsque l'application est fermée.</p></div>
+            <div><h2>Android</h2><p>DroidGuardian analyse le téléphone depuis l'ordinateur, par câble USB, et signale des indices de risque dans les applications, les autorisations et les réglages. Ces indices concernent notamment l'exposition de données, le suivi de l'utilisation de l'appareil et l'affaiblissement de la protection d'Android. Le Companion, sur le téléphone, est facultatif.</p><div class="hero-transfer"><h3><a href="#transferencia">Transfert de fichiers</a></h3><p>Avec le Companion, vous envoyez et recevez également des fichiers et des dossiers par Wi-Fi, directement entre appareils appairés, sur un canal chiffré. Dans l'usage courant, la personne qui reçoit accepte chaque envoi.</p></div></div>
+            <div><h2>Windows</h2><p>Lorsque vous activez la surveillance, DroidGuardian enregistre l'installation, la mise à jour et la désinstallation de programmes, ainsi que les modifications du Registre Windows. Il crée également des sauvegardes chiffrées du Registre Windows. Dans la version installée, un service maintient la surveillance en fonctionnement même lorsque l'application est fermée.</p><div class="hero-transfer"><h3><a href="#transferencia">Transfert de fichiers</a></h3><p>Vous envoyez et recevez également des fichiers et des dossiers par Wi-Fi, directement entre appareils appairés, sur un canal chiffré. Dans l'usage courant, la personne qui reçoit accepte chaque envoi.</p></div></div>
           </div>
           <p class="lead hero-note">Un indice mérite un examen et ne prouve pas que le téléphone ou l'ordinateur a été compromis. L'analyse reste sur cet ordinateur, sans root. DroidGuardian ne remplace pas un antivirus.</p>
           <div class="cta-row" data-setup-cta>
@@ -177,7 +177,7 @@
         </section>
       </section>
 
-      <section class="section">
+      <section class="section" id="transferencia">
         <div class="section-head">
           <h2>Transfert de fichiers entre appareils, chiffré de bout en bout</h2>
           <p class="section-lead">Les fichiers partent d'un appareil avec DroidGuardian et arrivent sur l'autre, sur le même réseau. Il n'y a ni serveur, ni cloud, ni autre intermédiaire sur le chemin.</p>
