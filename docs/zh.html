@@ -5,17 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="light" />
     <meta name="theme-color" content="#f4f6fc" />
-    <meta name="description" content="DroidGuardian 通过 USB 线从计算机检查 Android 手机，并指出应用、权限和设置中的风险迹象。这里所说的风险，是指应用或系统设置使数据暴露、跟踪手机的使用情况，或削弱 Android 的防护。迹象值得复核，并不能证明手机已被入侵。手机上的 Companion 为可选。分析保留在这台计算机上，不使用 root，也不能替代杀毒软件。" />
-    <title>DroidGuardian — 在 Windows 上检查 Android</title>
+    <meta name="description" content="DroidGuardian 可检查 Android 手机并监控 Windows 计算机。对于 Android，DroidGuardian 通过 USB 线进行分析，并指出应用、权限和设置中的风险迹象。对于 Windows，可选的监控功能会记录已安装程序和 Windows 注册表的变化，DroidGuardian 还会创建 Windows 注册表的加密备份。" />
+    <title>DroidGuardian — Android 与 Windows 检查</title>
     <link rel="icon" href="media/favicon.ico" />
-    <link rel="stylesheet" href="site.css?v=20261226" />
+    <link rel="stylesheet" href="site.css?v=20261226-3" />
   </head>
   <body>
     <header class="topbar">
       <div class="topbar-inner">
         <a class="brand" href="zh.html">
           <img src="media/logo.png" alt="" />
-          <span><strong>DroidGuardian</strong><span>Android 检查</span></span>
+          <span><strong>DroidGuardian</strong><span>Android 与 Windows 检查</span></span>
         </a>
         <nav class="lang" aria-label="语言">
         <a href="pt.html">PT</a>
@@ -29,13 +29,27 @@
     <main class="wrap">
       <section class="hero">
         <div>
-          <p class="kicker">Android 检查</p>
+          <p class="kicker">Android 与 Windows 检查</p>
           <h1>DroidGuardian</h1>
-          <p class="lead">DroidGuardian 通过 USB 线从计算机检查 Android 手机，并指出应用、权限和设置中的风险迹象。这里所说的风险，是指应用或系统设置使数据暴露、跟踪手机的使用情况，或削弱 Android 的防护。迹象值得复核，并不能证明手机已被入侵。手机上的 Companion 为可选。分析保留在这台计算机上，不使用 root，也不能替代杀毒软件。</p>
-          <div class="cta-row" data-setup-cta>
-            <a class="cta cta-primary" data-setup-link data-fallback-version="0.4.19" data-fallback-setup="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.19/DroidGuardian-0.4.19-setup.exe" href="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.19/DroidGuardian-0.4.19-setup.exe">下载 Windows 安装程序</a>
-            <p class="cta-version" data-setup-version>版本：0.4.19</p>
+          <p class="lead hero-intro">DroidGuardian 可检查 Android 手机并监控 Windows 计算机。</p>
+          <div class="hero-platforms">
+            <div><h2>Android</h2><p>DroidGuardian 通过 USB 线从计算机检查手机，并指出应用、权限和设置中的风险迹象。这些迹象包括数据暴露、手机使用情况被跟踪，以及 Android 的防护被削弱。手机上的 Companion 为可选。</p></div>
+            <div><h2>Windows</h2><p>启用监控后，DroidGuardian 会记录程序的安装、更新和卸载，以及 Windows 注册表的更改。它还会创建 Windows 注册表的加密备份。在已安装版本中，即使应用已关闭，监控也会由一项服务继续执行。</p></div>
           </div>
+          <p class="lead hero-note">发现迹象时应进行复核，但这并不能证明手机或计算机已被入侵。分析保留在这台计算机上，不使用 root。DroidGuardian 不能替代杀毒软件。</p>
+          <div class="cta-row" data-setup-cta>
+            <a class="cta cta-primary" data-setup-link data-fallback-version="0.4.20" data-fallback-setup="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.20/DroidGuardian-0.4.20-setup.exe" href="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.20/DroidGuardian-0.4.20-setup.exe">下载 Windows 安装程序</a>
+            <p class="cta-version" data-setup-version>版本：0.4.20</p>
+          </div>
+          <aside class="hero-news" aria-labelledby="hero-news-title">
+            <h2 id="hero-news-title">0.4.20 版本新功能</h2>
+            <ul>
+              <li>DroidGuardian Monitor 服务：在应用关闭时继续执行 Windows 监控和备份。停用该服务需要输入卸载密码。</li>
+              <li>DroidGuardian 在后台自动更新，通知为可选。</li>
+              <li>应用自行将 Windows 注册表备份压缩为 7z 格式，并在 15 天后自动删除这些备份。</li>
+            </ul>
+            <a href="#novidades">查看详情</a>
+          </aside>
         </div>
         <div class="hero-art">
           <img src="media/mascote.png?v=20261226" alt="" width="382" height="634" />
@@ -44,21 +58,25 @@
 
       <section class="section" id="novidades">
         <div class="section-head">
-          <h2>0.4.19 版本新功能</h2>
+          <h2>0.4.20 版本新功能</h2>
         </div>
         <section class="panel">
           <ul>
-              <li>在“Windows”页面中，您可以分别启用“监控程序”和“监控 Windows 注册表”选项。DroidGuardian 会记录程序何时被安装、更新或卸载，以及 Windows 注册表何时发生变化。这两个选项默认停用，只有在您确认后才会启用。监控期间，DroidGuardian 只读取这些信息。DroidGuardian 处于打开状态或位于通知区域时，监控会持续运行。您还可以启用“随 Windows 启动”选项，该选项会在您登录 Windows 时于通知区域中打开 DroidGuardian。</li>
-              <li>DroidGuardian 会读取 Windows 注册表中所有可访问的区域，也包括其他用户的区域（前提是这些用户的配置文件已加载）。这些区域可能包含机密数据。不可用的区域未被纳入读取范围。这并不表示计算机是安全的。一次更改并不能确认存在威胁。DroidGuardian 只指出迹象，不能替代杀毒软件。</li>
-              <li>Windows 注册表的每日备份默认启用，在“监控 Windows 注册表”处于启用状态时每天创建一个备份。您可以停用每日备份，也可以手动创建备份。DroidGuardian 会加密保存历史记录和备份，并且仅将它们保存在这台计算机上。备份仅包含 Windows 注册表中可访问的区域。备份依赖于创建它们时所用的 Windows 账户，可能无法在其他账户或其他计算机上打开。您可以验证备份的完整性并比较备份。经您确认后，您还可以从备份中将一个 Windows 注册表项导出为 .reg 文件。导出的文件未加密，并且可能包含机密数据。导入此文件会更改 Windows 注册表，并可能损坏 Windows。DroidGuardian 不会自动恢复 Windows。</li>
+              <li>在“Windows”页面中，您可以分别启用“监控程序”和“监控 Windows 注册表”选项。DroidGuardian 会记录程序何时被安装、更新或卸载，以及 Windows 注册表何时发生变化。这两个选项默认停用，只有在您确认后才会启用。监控期间，DroidGuardian 只读取这些信息。在已安装版本中，应用关闭时，DroidGuardian Monitor 服务会继续监控。您还可以启用“随 Windows 启动”选项，该选项会在您登录 Windows 时于通知区域中打开 DroidGuardian。</li>
+              <li>监控期间，DroidGuardian Monitor 服务会读取计算机注册表中可访问的区域，以及与该服务关联的 Windows 账户的注册表中可访问的区域。这些区域可能包含机密数据。不可用的区域未被纳入读取范围。这并不表示计算机是安全的。一次更改并不能确认存在威胁。DroidGuardian 只指出迹象，不能替代杀毒软件。</li>
+              <li>Windows 注册表的每日备份默认启用，在“监控 Windows 注册表”处于启用状态时每天创建一个备份。您可以停用每日备份，也可以手动创建备份。在已安装版本中，停用每日备份需要输入卸载密码。DroidGuardian 会加密保存历史记录和备份，并且仅将它们保存在这台计算机上。备份仅包含 Windows 注册表中可访问的区域。在已安装版本中，关联账户后，由该服务保存这些数据，只有关联的账户才能通过应用访问这些数据。该服务保存的备份无法在其他计算机上打开。您可以验证备份的完整性并比较备份。经您确认后，您还可以从备份中将一个 Windows 注册表项导出为 .reg 文件。导出的文件未加密，并且可能包含机密数据。导入此文件会更改 Windows 注册表，并可能损坏 Windows。DroidGuardian 不会自动恢复 Windows。</li>
               <li>卸载 DroidGuardian 需要输入在安装期间设置的卸载密码，密码长度为 8 到 128 个字符。如果您从还没有此密码的旧版本进行更新，安装程序也会要求您设置该密码。之后的更新会保留原有密码。请将密码保存在安全的地方。忘记的卸载密码无法找回。</li>
+              <li>DroidGuardian 的 Windows 已安装版本包含 DroidGuardian Monitor 服务，该服务显示在 Windows“服务”中。它使用本地系统账户随 Windows 启动，在应用关闭时以及用户登录之前，也会执行您已启用的监控。监控期间，该服务会读取计算机的注册表和关联账户的注册表，不会读取 SAM 和 SECURITY 区域，也不会读取其他用户的注册表。以管理员身份创建的备份可能包含这些区域以及其他用户的注册表。停用服务或监控，以及手动更新或卸载 DroidGuardian 时，需要输入卸载密码。</li>
+              <li>所有已保存 15 天或更久的 Windows 注册表备份，包括手动备份和以管理员身份创建的备份，都会被自动删除。最多保留 7 个每日备份、3 个手动备份和 2 个以管理员身份创建的备份。自动清理不会删除已导出的文件。</li>
+              <li>在 Windows 已安装版本中，DroidGuardian Monitor 服务会检查公共仓库中是否有新版本，并在后台安装新版本，且只安装比当前版本新且经过签名的版本。自动更新默认启用，并且默认在不显示通知的情况下进行。自动更新会在不要求输入密码的情况下下载和安装。您可以在“设置”中停用自动更新或启用通知。在“设置”的自动更新选项中，只有停用自动更新时才需要输入卸载密码。安装会等待正在进行的操作结束以及应用窗口关闭。如果安装失败，会恢复到之前的版本。安装或更新 Companion 仍然需要确认。</li>
+              <li>DroidGuardian 会自行以高压缩率将 Windows 注册表备份压缩为 7z 格式，然后对其进行加密，无需其他程序。旧备份仍然可用，并会逐步转换，同时保留原始日期。转换不会重新计算自动删除前的 15 天期限。</li>
           </ul>
         </section>
       </section>
 
       <section class="section" id="telas">
         <div class="section-head">
-          <h2>Android 与 Windows 界面一起工作。</h2>
+          <h2>Android 与 Windows 界面协同工作</h2>
         </div>
         <div class="gallery gallery-pc" data-gallery>
           <h3 class="gallery-title">Windows 界面</h3>
@@ -128,7 +146,7 @@
       <section class="section">
         <div class="section-head">
           <h2>您需要准备什么</h2>
-          <p class="section-lead">主程序在 Windows 上运行。手机需在开启 USB 调试后连接。Companion 是可选的。</p>
+          <p class="section-lead">主程序在 Windows 上运行。手机通过数据线连接，并需开启 USB 调试。Companion 是可选的。</p>
         </div>
         <dl class="compat">
           <dt>计算机</dt>
@@ -149,11 +167,11 @@
       <section class="section" id="seguranca">
         <div class="section-head">
           <h2>为什么需要开发者模式和 USB 调试</h2>
-          <p class="section-lead">完整分析需要通过数据线读取手机。只有开启 USB 调试后，Android 才会开放这项官方读取。</p>
+          <p class="section-lead">完整分析需要通过数据线读取手机。只有开启 USB 调试后，Android 才会允许读取这些信息。</p>
         </div>
         <section class="panel">
-          <p>普通 USB 连接可以给手机充电或复制照片，但不能让计算机列出已安装的应用、权限、进程、内存和敏感设置。</p>
-          <p>USB 调试是 Android 提供这项读取的官方入口，位于开发者选项中。因此需要先打开开发者模式：没有它，USB 调试菜单不会出现。</p>
+          <p>Android 不允许普通计算机通过数据线读取手机的应用列表、权限、进程和敏感设置。普通数据线足以给手机充电或复制照片，但不足以进行这项分析。</p>
+          <p>这项读取使用 USB 调试，这是开发者模式中的一个选项。未开启开发者模式时，USB 调试菜单不会出现。</p>
           <p>接上数据线后，手机会弹出提示，请您授权这台计算机。只有授权之后，DroidGuardian 才会读取设备。程序不使用 root，不解锁引导加载程序，也不会关闭 Android 的保护。分析结束后，您可以关闭 USB 调试。</p>
           <p>文件传输是另一项功能。它使用 Wi-Fi 网络，不依赖 USB 调试。</p>
         </section>
@@ -200,7 +218,7 @@
           <div class="feature-shot"><img src="screenshots/win-01-conexao.png" alt="连接并分析" /></div>
           <div class="feature-copy">
             <h3>连接并分析</h3>
-            <p>用数据线连接手机，授权 USB 调试，并选择要检查的内容。</p>
+            <p>用数据线连接手机，授权这台计算机，并选择要检查的内容。</p>
             <ul>
               <li>设备列表和授权状态</li>
               <li>可选的 Companion，仅在您确认后安装</li>
@@ -292,7 +310,7 @@
           <h3>网络和文件</h3>
           <ul>
               <li>检查计算机和手机是否在同一 Wi-Fi 网络</li>
-              <li>显示地址和开放端口；数据不可用并不能确认安全</li>
+              <li>显示地址和开放端口；数据不可用并不能确认设备安全</li>
               <li>在已配对的设备之间直接传输文件，没有服务器、云端或其他中间环节</li>
               <li>端到端加密通道，并需接受该批次</li>
               <li>文件传输记录不保存文件内容</li>
@@ -341,7 +359,7 @@
           <ul>
           <li>不使用 root、漏洞利用或解锁引导加载程序。</li>
           <li>不采集消息、屏幕或输入内容。手机分析不会采集凭据。如果您启用 Windows 注册表监控，保存的数据和备份可能包含 Windows 注册表中已存储的凭据。</li>
-          <li>不会在未经您确认的情况下安装或移除应用。</li>
+          <li>不会在未经您确认的情况下安装或移除应用，但有一个例外：Windows 版 DroidGuardian 自身的自动更新。此功能在已安装版本中默认启用，会在后台安装经过签名的新版本，不要求确认，也不要求输入密码。在“设置”的自动更新选项中，只有停用自动更新时才需要输入卸载密码。</li>
           <li>不会把分析内容发送到外部服务。</li>
           <li>不会把不可用的数据视为安全。</li>
           <li>不能替代杀毒软件，也不会自行移除应用。</li>
@@ -354,7 +372,8 @@
           <h2>隐私</h2>
         </div>
         <section class="panel"><p>分析保留在这台计算机上。程序打开时，会下载公开指标列表，不会发送设备数据。文件传输只使用本地网络：文件在已配对的设备之间直接传输，并采用端到端加密，没有服务器、云端或其他中间环节。未配对时不会写入任何内容。文件只有在接受该批次之后才会经加密通道写入，除非接收方开启了可免去这次接受的时限或密码。安装包和程序在写入前始终会询问。</p>
-          <p>如果您启用新版本提醒，程序会自动查询 DroidGuardian 公开网站，以检查是否有新版本。您也可以点击“立即检查”按钮手动进行此查询。在这两种情况下，程序都不会发送设备数据。</p>
+          <p>新版本提醒是一项独立于自动更新的选项。如果您启用此提醒，程序会自动查询 DroidGuardian 公开网站，以检查是否有新版本。您也可以点击“立即检查”按钮手动进行此查询。在这两种情况下，程序都不会发送设备数据。</p>
+          <p>在 Windows 已安装版本中，自动更新默认启用。启用期间，即使应用已关闭，或者尚未有任何 Windows 账户关联到该服务，DroidGuardian Monitor 服务也会查询 DroidGuardian 在 GitHub 上的公共仓库或 DroidGuardian 公开网站。此查询不会发送设备数据或监控数据。GitHub 会收到互联网连接的常规数据，例如 IP 地址。</p>
           <p>如果您启用 Windows 监控，DroidGuardian 会加密保存历史记录和备份。这些数据仅保存在这台计算机上，卸载后仍会保留在这台计算机上。导出的 .reg 文件未加密，并且可能包含机密数据。</p></section>
       </section>
 

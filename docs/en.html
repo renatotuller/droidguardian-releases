@@ -5,17 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="light" />
     <meta name="theme-color" content="#f4f6fc" />
-    <meta name="description" content="DroidGuardian inspects an Android phone from the computer over a USB cable and points to risk indications in apps, permissions, and settings. Here, risk means that an app or a system setting exposes data, tracks how the phone is used, or weakens Android’s protection. An indication deserves review and does not prove that the phone was compromised. Companion, on the phone, is optional. The analysis stays on this computer, does not use root, and does not replace antivirus software." />
-    <title>DroidGuardian — Android diagnostics on Windows</title>
+    <meta name="description" content="DroidGuardian inspects Android phones and monitors your Windows computer. On Android, the analysis is performed over a USB cable and points to risk indications in apps, permissions, and settings. On Windows, optional monitoring records changes to installed programs and to the Windows Registry, and DroidGuardian creates encrypted backups of that Registry." />
+    <title>DroidGuardian — diagnostics for Android and Windows</title>
     <link rel="icon" href="media/favicon.ico" />
-    <link rel="stylesheet" href="site.css?v=20261226" />
+    <link rel="stylesheet" href="site.css?v=20261226-3" />
   </head>
   <body>
     <header class="topbar">
       <div class="topbar-inner">
         <a class="brand" href="en.html">
           <img src="media/logo.png" alt="" />
-          <span><strong>DroidGuardian</strong><span>Android diagnostics</span></span>
+          <span><strong>DroidGuardian</strong><span>Android and Windows diagnostics</span></span>
         </a>
         <nav class="lang" aria-label="Language">
         <a href="pt.html">PT</a>
@@ -29,13 +29,27 @@
     <main class="wrap">
       <section class="hero">
         <div>
-          <p class="kicker">Android diagnostics</p>
+          <p class="kicker">Android and Windows diagnostics</p>
           <h1>DroidGuardian</h1>
-          <p class="lead">DroidGuardian inspects an Android phone from the computer over a USB cable and points to risk indications in apps, permissions, and settings. Here, risk means that an app or a system setting exposes data, tracks how the phone is used, or weakens Android’s protection. An indication deserves review and does not prove that the phone was compromised. Companion, on the phone, is optional. The analysis stays on this computer, does not use root, and does not replace antivirus software.</p>
-          <div class="cta-row" data-setup-cta>
-            <a class="cta cta-primary" data-setup-link data-fallback-version="0.4.19" data-fallback-setup="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.19/DroidGuardian-0.4.19-setup.exe" href="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.19/DroidGuardian-0.4.19-setup.exe">Download the Windows installer</a>
-            <p class="cta-version" data-setup-version>Version: 0.4.19</p>
+          <p class="lead hero-intro">DroidGuardian inspects Android phones and monitors your Windows computer.</p>
+          <div class="hero-platforms">
+            <div><h2>Android</h2><p>DroidGuardian inspects the phone from the computer over a USB cable and points to risk indications in apps, permissions, and settings. These indications include data exposure, tracking of device use, and weakening of Android’s protection. Companion, on the phone, is optional.</p></div>
+            <div><h2>Windows</h2><p>When you turn on monitoring, DroidGuardian records program installations, updates, and uninstallations, as well as changes to the Windows Registry. It also creates encrypted backups of the Windows Registry. In the installed version, a service keeps monitoring running even when the application is closed.</p></div>
           </div>
+          <p class="lead hero-note">An indication deserves review and does not prove that the phone or the computer was compromised. The analysis stays on this computer and does not use root. DroidGuardian does not replace antivirus software.</p>
+          <div class="cta-row" data-setup-cta>
+            <a class="cta cta-primary" data-setup-link data-fallback-version="0.4.20" data-fallback-setup="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.20/DroidGuardian-0.4.20-setup.exe" href="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.20/DroidGuardian-0.4.20-setup.exe">Download the Windows installer</a>
+            <p class="cta-version" data-setup-version>Version: 0.4.20</p>
+          </div>
+          <aside class="hero-news" aria-labelledby="hero-news-title">
+            <h2 id="hero-news-title">What’s new in version 0.4.20</h2>
+            <ul>
+              <li>DroidGuardian Monitor service: keeps Windows monitoring and backups running when the application is closed. You must enter the uninstall password to disable the service.</li>
+              <li>Automatic background updates of DroidGuardian, with optional notices.</li>
+              <li>Compression of Windows Registry backups into 7z format by the application itself, and automatic deletion of these backups after 15 days.</li>
+            </ul>
+            <a href="#novidades">View details</a>
+          </aside>
         </div>
         <div class="hero-art">
           <img src="media/mascote.png?v=20261226" alt="" width="382" height="634" />
@@ -44,21 +58,25 @@
 
       <section class="section" id="novidades">
         <div class="section-head">
-          <h2>What’s new in version 0.4.19</h2>
+          <h2>What’s new in version 0.4.20</h2>
         </div>
         <section class="panel">
           <ul>
-              <li>On the Windows page, you can turn on Monitor programs and Monitor the Windows Registry separately. DroidGuardian records when programs are installed, updated, or uninstalled and when the Windows Registry changes. Both options are turned off by default and are turned on only after you confirm. During monitoring, DroidGuardian only reads this information. Monitoring works while DroidGuardian is open or in the notification area. You can also turn on Start with Windows, which opens DroidGuardian in the notification area when you sign in to Windows.</li>
-              <li>DroidGuardian reads all accessible areas of the Windows Registry, including those of other users whose profiles are loaded. These areas may contain confidential data. An unavailable area was not included in the read. This does not mean the computer is safe. A change does not confirm a threat. DroidGuardian points to indications and does not replace an antivirus.</li>
-              <li>Daily backup of the Windows Registry is turned on by default and creates one backup per day while Monitor the Windows Registry is turned on. You can turn off Daily backup or create a manual backup. DroidGuardian saves the history and backups in encrypted form and keeps them only on this computer. Backups contain only the accessible areas of the Windows Registry. They depend on the Windows account used to create them and may not open in another account or on another computer. You can verify the integrity of backups and compare them. After you confirm, you can also export a Windows Registry key from a backup to a .reg file. The exported file is not encrypted and may contain confidential data. Importing this file changes the Windows Registry and may damage Windows. DroidGuardian does not restore Windows automatically.</li>
+              <li>On the Windows page, you can turn on Monitor programs and Monitor the Windows Registry separately. DroidGuardian records when programs are installed, updated, or uninstalled and when the Windows Registry changes. Both options are turned off by default and are turned on only after you confirm. During monitoring, DroidGuardian only reads this information. In the installed version, the DroidGuardian Monitor service continues monitoring when the application is closed. You can also turn on Start with Windows, which opens DroidGuardian in the notification area when you sign in to Windows.</li>
+              <li>During monitoring, the DroidGuardian Monitor service reads the accessible Registry areas of the computer and of the Windows account associated with the service. These areas may contain confidential data. An unavailable area was not read. This does not mean the computer is safe. A change does not confirm a threat. DroidGuardian points to indications and does not replace an antivirus.</li>
+              <li>Daily backup of the Windows Registry is turned on by default and creates one backup per day while Monitor the Windows Registry is turned on. You can turn off Daily backup or create a manual backup. In the installed version, you must enter the uninstall password to turn off Daily backup. DroidGuardian saves the history and backups in encrypted form and keeps them only on this computer. Backups contain only the accessible areas of the Windows Registry. In the installed version, once the account is associated, the service stores this data, and only the associated account can access it through the application. Backups stored by the service cannot be opened on another computer. You can verify the integrity of backups and compare them. After you confirm, you can also export a Windows Registry key from a backup to a .reg file. The exported file is not encrypted and may contain confidential data. Importing this file changes the Windows Registry and may damage Windows. DroidGuardian does not restore Windows automatically.</li>
               <li>To uninstall DroidGuardian, you must enter an uninstall password of 8 to 128 characters, which you set during installation. If you update from an earlier version that does not yet have this password, the installer will also ask you to set one. Subsequent updates keep the same password. Keep the password in a safe place. A forgotten uninstall password cannot be recovered.</li>
+              <li>The installed Windows version of DroidGuardian includes the DroidGuardian Monitor service, visible in Windows Services. It starts with Windows using the Local System account and runs the monitoring you have turned on, even when the application is closed and before sign-in. During monitoring, the service reads the computer’s Registry and the associated account’s Registry, without reading the SAM and SECURITY areas or other users’ Registry. A backup as administrator may include these areas and other users’ Registry. You must enter the uninstall password to disable the service or turn off monitoring, to update DroidGuardian manually, and to uninstall DroidGuardian.</li>
+              <li>All Windows Registry backups that are 15 days old or older, including manual backups and backups created as administrator, are deleted automatically. Up to 7 daily backups, 3 manual backups, and 2 backups created as administrator are kept. Automatic cleanup does not delete exported files.</li>
+              <li>In the installed version for Windows, the DroidGuardian Monitor service checks the public repository for new versions and installs only newer, signed versions in the background. By default, automatic updates are enabled and take place without notices. Automatic updates are downloaded and installed without asking for a password. You can disable automatic updates or turn on notices in Settings. Among the automatic update options in Settings, the uninstall password is required only to disable automatic updates. Installation waits for ongoing operations to finish and for the application window to close. If installation fails, the previous version is restored. Companion still requires confirmation to be installed or updated.</li>
+              <li>DroidGuardian itself compresses Windows Registry backups into 7z format with high compression and then encrypts them, without needing another program. Old backups remain available and are converted gradually, keeping their original dates. Conversion does not reset the 15-day period for automatic deletion.</li>
           </ul>
         </section>
       </section>
 
       <section class="section" id="telas">
         <div class="section-head">
-          <h2>Android and Windows interfaces - Working together.</h2>
+          <h2>Android and Windows interfaces working together</h2>
         </div>
         <div class="gallery gallery-pc" data-gallery>
           <h3 class="gallery-title">Windows screens</h3>
@@ -128,7 +146,7 @@
       <section class="section">
         <div class="section-head">
           <h2>What you need</h2>
-          <p class="section-lead">The main program runs on Windows. The phone is accessed through USB debugging. Companion is optional.</p>
+          <p class="section-lead">The main program runs on Windows. The phone connects through the cable, with USB debugging turned on. Companion is optional.</p>
         </div>
         <dl class="compat">
           <dt>Computer</dt>
@@ -149,11 +167,11 @@
       <section class="section" id="seguranca">
         <div class="section-head">
           <h2>Why Developer mode and USB debugging are required</h2>
-          <p class="section-lead">The full analysis needs to read the phone over the cable. Android releases that official reading only when USB debugging is on.</p>
+          <p class="section-lead">The full analysis needs to read the phone over the cable. Android allows this reading only when USB debugging is on.</p>
         </div>
         <section class="panel">
-          <p>An ordinary USB connection can charge the phone or copy photos. It does not let the computer list installed apps, permissions, processes, memory, and sensitive settings.</p>
-          <p>USB debugging is Android’s official interface for that reading. It sits inside Developer options. Developer mode must be turned on because, without it, the USB debugging menu does not appear.</p>
+          <p>Android does not let an ordinary computer use the cable to read the phone’s list of apps, permissions, processes, and sensitive settings. An ordinary cable is enough to charge the device or copy photos, but not for this analysis.</p>
+          <p>This reading uses USB debugging, an option found in Developer mode. Without turning on Developer mode, the USB debugging menu does not appear.</p>
           <p>On the cable, the phone shows a prompt and asks you to authorize this computer. DroidGuardian reads the device only after that authorization. The program does not use root, does not unlock the bootloader, and does not turn off Android’s protection. After the analysis, you can turn USB debugging off.</p>
           <p>File transfer is a separate function. It uses the Wi-Fi network and does not depend on USB debugging.</p>
         </section>
@@ -176,7 +194,7 @@
           </section>
           <section class="panel">
             <h3>Pairing and the encrypted channel</h3>
-            <p>The first time, both screens show the same code. You compare that code. It does not travel over the network. A third party in the middle of the connection would show different codes.</p>
+            <p>The first time, both screens show the same code. You compare that code. It does not travel over the network. A third party in the middle of the connection would cause the two screens to show different codes.</p>
             <ul>
               <li>After pairing, the content travels encrypted end to end</li>
               <li>In ordinary use, the receiver accepts each send</li>
@@ -200,7 +218,7 @@
           <div class="feature-shot"><img src="screenshots/win-01-conexao.png" alt="Connect and analyze" /></div>
           <div class="feature-copy">
             <h3>Connect and analyze</h3>
-            <p>Connect the phone with the cable, authorize USB debugging, and choose what to inspect.</p>
+            <p>Connect the phone with the cable, authorize this computer, and choose what to inspect.</p>
             <ul>
               <li>Device list and authorization state</li>
               <li>Optional Companion, installed only after you confirm</li>
@@ -341,7 +359,7 @@
           <ul>
           <li>It does not use root, exploits, or bootloader unlock.</li>
           <li>It does not capture messages, the screen, or typed text. The phone analysis does not capture credentials. If you turn on Windows Registry monitoring, the saved data and backups may contain credentials already stored in the Windows Registry.</li>
-          <li>It does not install or remove apps without your confirmation.</li>
+          <li>It does not install or remove apps without your confirmation, with one exception: automatic updates of DroidGuardian itself for Windows. This feature is enabled by default in the installed version and installs new signed versions in the background, without asking for confirmation or a password. Among the automatic update options in Settings, the uninstall password is required only to disable automatic updates.</li>
           <li>It does not send the analysis contents to an external service.</li>
           <li>It does not treat unavailable data as safe.</li>
           <li>It does not replace antivirus software and does not remove apps on its own.</li>
@@ -354,7 +372,8 @@
           <h2>Privacy</h2>
         </div>
         <section class="panel"><p>The analysis stays on this computer. On launch, the program downloads the public indicator list and does not send device data. File transfer uses only the local network: files go directly between paired devices, encrypted end to end, with no server, cloud, or intermediary. Without pairing, nothing is saved. A file is saved only after acceptance of the batch, over an encrypted channel, unless the receiver turned on a time window or password that waives that acceptance. Installers and programs always ask before the file is saved.</p>
-          <p>If you turn on new version notifications, the program automatically checks the public DroidGuardian website to see if a new version is available. You can also check manually with the Check now button. In both cases, the program does not send device data.</p>
+          <p>New version notifications are a separate option from automatic updates. If you turn on these notifications, the program automatically checks the public DroidGuardian website to see if a new version is available. You can also check manually with the Check now button. In both cases, the program does not send device data.</p>
+          <p>In the installed version for Windows, automatic updates are enabled by default. While they are enabled, the DroidGuardian Monitor service checks DroidGuardian’s public repository on GitHub or the public DroidGuardian website, even when the application is closed and even if no Windows account is associated with the service. This check does not send device data or monitoring data. GitHub receives the usual data from an internet connection, such as the IP address.</p>
           <p>If you turn on Windows monitoring, DroidGuardian will save the history and backups in encrypted form. This data stays only on this computer and remains there after uninstallation. The exported .reg file is not encrypted and may contain confidential data.</p></section>
       </section>
 

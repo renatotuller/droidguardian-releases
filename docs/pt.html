@@ -5,17 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="light" />
     <meta name="theme-color" content="#f4f6fc" />
-    <meta name="description" content="O DroidGuardian analisa um celular Android pelo computador, por meio do cabo USB, e aponta indícios de risco em aplicativos, permissões e configurações. O risco, aqui, é o de um aplicativo ou de uma configuração do sistema expor dados, acompanhar o uso do aparelho ou enfraquecer a proteção do Android. Um indício merece revisão e não prova que o aparelho foi comprometido. O Companion, no celular, é opcional. A análise permanece neste computador, sem root, e não substitui um antivírus." />
-    <title>DroidGuardian — diagnóstico Android no Windows</title>
+    <meta name="description" content="O DroidGuardian analisa celulares Android e monitora o computador com Windows. No Android, a análise é feita pelo cabo USB e aponta indícios de risco em aplicativos, permissões e configurações. No Windows, o monitoramento opcional registra mudanças nos programas instalados e no Registro do Windows, e o DroidGuardian cria backups criptografados desse Registro." />
+    <title>DroidGuardian — diagnóstico para Android e Windows</title>
     <link rel="icon" href="media/favicon.ico" />
-    <link rel="stylesheet" href="site.css?v=20261226" />
+    <link rel="stylesheet" href="site.css?v=20261226-3" />
   </head>
   <body>
     <header class="topbar">
       <div class="topbar-inner">
         <a class="brand" href="pt.html">
           <img src="media/logo.png" alt="" />
-          <span><strong>DroidGuardian</strong><span>Diagnóstico Android</span></span>
+          <span><strong>DroidGuardian</strong><span>Diagnóstico Android e Windows</span></span>
         </a>
         <nav class="lang" aria-label="Idioma">
         <a href="pt.html" aria-current="page">PT</a>
@@ -29,13 +29,27 @@
     <main class="wrap">
       <section class="hero">
         <div>
-          <p class="kicker">Diagnóstico Android</p>
+          <p class="kicker">Diagnóstico Android e Windows</p>
           <h1>DroidGuardian</h1>
-          <p class="lead">O DroidGuardian analisa um celular Android pelo computador, por meio do cabo USB, e aponta indícios de risco em aplicativos, permissões e configurações. Aqui, o risco é o de um aplicativo ou de uma configuração do sistema expor dados, acompanhar o uso do aparelho ou enfraquecer a proteção do Android. Um indício merece revisão e não prova que o aparelho foi comprometido. O Companion, no celular, é opcional. A análise permanece neste computador, sem root, e não substitui um antivírus.</p>
-          <div class="cta-row" data-setup-cta>
-            <a class="cta cta-primary" data-setup-link data-fallback-version="0.4.19" data-fallback-setup="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.19/DroidGuardian-0.4.19-setup.exe" href="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.19/DroidGuardian-0.4.19-setup.exe">Baixar instalador do Windows</a>
-            <p class="cta-version" data-setup-version>Versão: 0.4.19</p>
+          <p class="lead hero-intro">O DroidGuardian analisa celulares Android e monitora o computador com Windows.</p>
+          <div class="hero-platforms">
+            <div><h2>Android</h2><p>O DroidGuardian analisa o celular pelo computador, por meio do cabo USB, e aponta indícios de risco em aplicativos, permissões e configurações. Esses indícios incluem a exposição de dados, o acompanhamento do uso do aparelho e o enfraquecimento da proteção do Android. O Companion, no celular, é opcional.</p></div>
+            <div><h2>Windows</h2><p>Quando você ativa o monitoramento, o DroidGuardian registra a instalação, a atualização e a desinstalação de programas e as alterações no Registro do Windows. Ele também cria backups criptografados do Registro do Windows. Na versão instalada, um serviço mantém o monitoramento em funcionamento mesmo com o aplicativo fechado.</p></div>
           </div>
+          <p class="lead hero-note">Um indício merece revisão e não prova que o celular ou o computador foi comprometido. A análise permanece neste computador, sem root. O DroidGuardian não substitui um antivírus.</p>
+          <div class="cta-row" data-setup-cta>
+            <a class="cta cta-primary" data-setup-link data-fallback-version="0.4.20" data-fallback-setup="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.20/DroidGuardian-0.4.20-setup.exe" href="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.20/DroidGuardian-0.4.20-setup.exe">Baixar instalador do Windows</a>
+            <p class="cta-version" data-setup-version>Versão: 0.4.20</p>
+          </div>
+          <aside class="hero-news" aria-labelledby="hero-news-title">
+            <h2 id="hero-news-title">Novidades da versão 0.4.20</h2>
+            <ul>
+              <li>Serviço DroidGuardian Monitor: mantém o monitoramento do Windows e os backups com o aplicativo fechado. Para desativar o serviço, é preciso informar a senha de desinstalação.</li>
+              <li>Atualização automática do DroidGuardian em segundo plano, com avisos opcionais.</li>
+              <li>Compactação dos backups do Registro do Windows em 7z pelo próprio aplicativo e exclusão automática desses backups após 15 dias.</li>
+            </ul>
+            <a href="#novidades">Ver detalhes</a>
+          </aside>
         </div>
         <div class="hero-art">
           <img src="media/mascote.png?v=20261226" alt="" width="382" height="634" />
@@ -44,14 +58,18 @@
 
       <section class="section" id="novidades">
         <div class="section-head">
-          <h2>Novidades da versão 0.4.19</h2>
+          <h2>Novidades da versão 0.4.20</h2>
         </div>
         <section class="panel">
           <ul>
-              <li>Na página Windows, você pode ativar separadamente as opções Monitorar programas e Monitorar o Registro do Windows. O DroidGuardian registra quando programas são instalados, atualizados ou desinstalados e quando o Registro do Windows muda. As duas opções vêm desativadas e só são ativadas após a sua confirmação. Durante o monitoramento, o DroidGuardian apenas lê essas informações. O monitoramento funciona enquanto o DroidGuardian estiver aberto ou na área de notificação. Você também pode ativar a opção Iniciar com o Windows, que abre o DroidGuardian na área de notificação quando você entra no Windows.</li>
-              <li>O DroidGuardian lê todas as áreas acessíveis do Registro do Windows, inclusive as de outros usuários cujos perfis estejam carregados. Essas áreas podem conter dados confidenciais. Uma área indisponível não foi incluída na leitura. Isso não significa que o computador esteja seguro. Uma alteração não confirma uma ameaça. O DroidGuardian aponta indícios e não substitui um antivírus.</li>
-              <li>O backup diário do Registro do Windows vem ativado por padrão e cria um backup por dia enquanto o monitoramento do Registro do Windows estiver ativado. Você pode desativar o backup diário ou criar um backup manual. O DroidGuardian salva o histórico e os backups criptografados e os mantém somente neste computador. Os backups contêm somente as áreas acessíveis do Registro do Windows. Eles dependem da conta do Windows usada para criá-los e podem não abrir em outra conta ou em outro computador. Você pode verificar a integridade dos backups e compará-los. Após a sua confirmação, você também pode exportar de um backup uma chave do Registro do Windows para um arquivo .reg. O arquivo exportado não é criptografado e pode conter dados confidenciais. Importar esse arquivo altera o Registro do Windows e pode danificar o Windows. O DroidGuardian não restaura o Windows automaticamente.</li>
+              <li>Na página Windows, você pode ativar separadamente as opções Monitorar programas e Monitorar o Registro do Windows. O DroidGuardian registra quando programas são instalados, atualizados ou desinstalados e quando o Registro do Windows muda. As duas opções vêm desativadas e só são ativadas após a sua confirmação. Durante o monitoramento, o DroidGuardian apenas lê essas informações. Na versão instalada, o serviço DroidGuardian Monitor continua o monitoramento com o aplicativo fechado. Você também pode ativar a opção Iniciar com o Windows, que abre o DroidGuardian na área de notificação quando você entra no Windows.</li>
+              <li>Durante o monitoramento, o serviço DroidGuardian Monitor lê as áreas acessíveis do Registro do computador e da conta do Windows associada ao serviço. Essas áreas podem conter dados confidenciais. Uma área indisponível não foi incluída na leitura. Isso não significa que o computador esteja seguro. Uma alteração não confirma uma ameaça. O DroidGuardian aponta indícios e não substitui um antivírus.</li>
+              <li>O backup diário do Registro do Windows vem ativado por padrão e cria um backup por dia enquanto o monitoramento do Registro do Windows estiver ativado. Você pode desativar o backup diário ou criar um backup manual. Na versão instalada, é preciso informar a senha de desinstalação para desativar o backup diário. O DroidGuardian salva o histórico e os backups de forma criptografada e os mantém somente neste computador. Os backups contêm somente as áreas acessíveis do Registro do Windows. Na versão instalada, após a associação da conta, o serviço guarda esses dados, e somente a conta associada pode acessá-los pelo aplicativo. Os backups guardados pelo serviço não podem ser abertos em outro computador. Você pode verificar a integridade dos backups e compará-los. Após a sua confirmação, você também pode exportar de um backup uma chave do Registro do Windows para um arquivo .reg. O arquivo exportado não é criptografado e pode conter dados confidenciais. Importar esse arquivo altera o Registro do Windows e pode danificar o Windows. O DroidGuardian não restaura o Windows automaticamente.</li>
               <li>Para desinstalar o DroidGuardian, é preciso informar uma senha de desinstalação de 8 a 128 caracteres, definida durante a instalação. Se você atualizar de uma versão anterior que ainda não tem essa senha, o instalador também pedirá que você a defina. As atualizações seguintes mantêm a mesma senha. Guarde a senha em um lugar seguro. Não é possível recuperar uma senha de desinstalação esquecida.</li>
+              <li>A versão instalada do DroidGuardian para Windows inclui o serviço DroidGuardian Monitor, visível em Serviços do Windows. Ele inicia com o Windows usando a conta Sistema Local e executa o monitoramento que você ativou, mesmo com o aplicativo fechado e antes do login. Durante o monitoramento, o serviço lê o Registro do computador e o da conta associada, sem ler as áreas SAM e SECURITY nem o Registro de outros usuários. Um backup como administrador pode incluir essas áreas e o Registro de outros usuários. É necessário informar a senha de desinstalação para desativar o serviço ou o monitoramento, para atualizar manualmente e para desinstalar o DroidGuardian.</li>
+              <li>Todos os backups do Registro do Windows com 15 dias ou mais, inclusive os manuais e os feitos como administrador, são apagados automaticamente. São mantidos até 7 backups diários, 3 manuais e 2 feitos como administrador. A limpeza automática não apaga os arquivos exportados.</li>
+              <li>Na versão instalada para Windows, o serviço DroidGuardian Monitor verifica se há novas versões no repositório público e instala em segundo plano somente versões mais recentes e assinadas. A atualização automática vem ativada e, por padrão, ocorre sem avisos. O download e a instalação automáticos ocorrem sem pedir senha. Você pode desativar a atualização automática ou ativar os avisos em Configurações. Nas opções de atualização automática em Configurações, a senha de desinstalação é exigida somente para desativar as atualizações automáticas. A instalação aguarda o término das operações em andamento e o fechamento da janela do aplicativo. Se a instalação falhar, a versão anterior é restaurada. O Companion continua exigindo confirmação para ser instalado ou atualizado.</li>
+              <li>O próprio DroidGuardian compacta os backups do Registro do Windows no formato 7z com alta compressão e depois os criptografa, sem precisar de outro programa. Os backups antigos continuam disponíveis e são convertidos gradualmente, mantendo a data original. A conversão não reinicia o prazo de 15 dias para a exclusão automática.</li>
           </ul>
         </section>
       </section>
@@ -341,7 +359,7 @@
           <ul>
           <li>Não usa root, exploit nem desbloqueio de bootloader.</li>
           <li>Não captura mensagens, tela nem o que é digitado. A análise do celular não captura credenciais. Se você ativar o monitoramento do Registro do Windows, os dados salvos e os backups poderão conter credenciais já armazenadas no Registro do Windows.</li>
-          <li>Não instala nem remove aplicativos sem a sua confirmação.</li>
+          <li>Não instala nem remove aplicativos sem a sua confirmação, com uma exceção: a atualização automática do próprio DroidGuardian para Windows. Essa função vem ativada na versão instalada e instala novas versões assinadas em segundo plano, sem pedir confirmação nem senha. Nas opções de atualização automática em Configurações, a senha de desinstalação é exigida somente para desativar as atualizações automáticas.</li>
           <li>Não envia o conteúdo da análise para um serviço externo.</li>
           <li>Não trata dado indisponível como seguro.</li>
           <li>Não substitui um antivírus e não remove aplicativos sozinho.</li>
@@ -354,7 +372,8 @@
           <h2>Privacidade</h2>
         </div>
         <section class="panel"><p>A análise permanece neste computador. Ao abrir o programa, ele baixa a lista pública de indicadores e não envia dados do aparelho. A transferência de arquivos usa só a rede local: os arquivos vão direto entre aparelhos pareados, cifrados de ponta a ponta, sem servidor, nuvem nem intermediário. Sem pareamento, nada é gravado. O arquivo só entra depois do aceite da leva, em canal cifrado, salvo quando quem recebe ligou prazo ou senha que dispensam esse aceite. Instaladores e programas sempre perguntam antes de gravar.</p>
-          <p>Se você ativar o aviso de nova versão, o programa consulta automaticamente o site público do DroidGuardian para verificar se há uma nova versão. Você também pode fazer essa consulta manualmente com o botão Verificar agora. Em ambos os casos, o programa não envia dados do aparelho.</p>
+          <p>O aviso de nova versão é uma opção separada da atualização automática. Se você ativar esse aviso, o programa consulta automaticamente o site público do DroidGuardian para verificar se há uma nova versão. Você também pode fazer essa consulta manualmente com o botão Verificar agora. Em ambos os casos, o programa não envia dados do aparelho.</p>
+          <p>Na versão instalada para Windows, a atualização automática vem ativada por padrão. Enquanto estiver ativada, o serviço DroidGuardian Monitor consulta o repositório público do DroidGuardian no GitHub ou o site público do DroidGuardian, mesmo com o aplicativo fechado e mesmo que nenhuma conta do Windows esteja associada ao serviço. Essa consulta não envia dados do aparelho nem do monitoramento. O GitHub recebe os dados comuns de uma conexão à internet, como o endereço IP.</p>
           <p>Se você ativar o monitoramento do Windows, o DroidGuardian salvará o histórico e os backups criptografados. Esses dados ficam somente neste computador e permanecem nele após a desinstalação. O arquivo .reg exportado não é criptografado e pode conter dados confidenciais.</p></section>
       </section>
 
