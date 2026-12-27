@@ -28,11 +28,11 @@ Um indício merece revisão e não prova que o celular ou o computador foi compr
 
 Baixe o instalador mais recente em **[Releases](https://github.com/renatotuller/droidguardian-releases/releases/latest)**.
 
-Versão atual: **0.4.23**.
+Versão atual: **0.4.24**.
 
 ## Instalação
 
-1. Baixe `DroidGuardian-0.4.23-setup.exe`.
+1. Baixe `DroidGuardian-0.4.24-setup.exe`.
 2. Abra o arquivo. Quando o instalador pedir, defina e confirme uma senha de desinstalação de 8 a 128 caracteres. Depois, conclua a instalação. O instalador cria atalhos e registra a desinstalação.
 3. No celular, ative o modo desenvolvedor, ligue a depuração USB e conecte o cabo. Autorize este computador quando o celular pedir.
 4. Em Conectar celular, atualize a lista e selecione o aparelho autorizado.

@@ -28,11 +28,11 @@ An indication deserves review and does not prove that the phone or the computer 
 
 Download the latest installer from **[Releases](https://github.com/renatotuller/droidguardian-releases/releases/latest)**.
 
-Current version: **0.4.23**.
+Current version: **0.4.24**.
 
 ## Installation
 
-1. Download `DroidGuardian-0.4.23-setup.exe`.
+1. Download `DroidGuardian-0.4.24-setup.exe`.
 2. Open the file. When the installer asks, set and confirm an uninstall password of 8 to 128 characters. Then finish the installation. The installer creates shortcuts and registers the uninstall entry.
 3. On the phone, turn on Developer mode and USB debugging, then connect the cable. Authorize this computer when the phone asks.
 4. On the Connect phone screen, refresh the list and select the authorized device.
