@@ -38,8 +38,8 @@
           </div>
           <p class="lead hero-note">An indication deserves review and does not prove that the phone or the computer was compromised. The analysis stays on this computer and does not use root. DroidGuardian does not replace antivirus software.</p>
           <div class="cta-row" data-setup-cta>
-            <a class="cta cta-primary" data-setup-link data-fallback-version="0.4.22" data-fallback-setup="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.22/DroidGuardian-0.4.22-setup.exe" href="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.22/DroidGuardian-0.4.22-setup.exe">Download the Windows installer</a>
-            <p class="cta-version" data-setup-version>Version: 0.4.22</p>
+            <a class="cta cta-primary" data-setup-link data-fallback-version="0.4.23" data-fallback-setup="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.23/DroidGuardian-0.4.23-setup.exe" href="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.23/DroidGuardian-0.4.23-setup.exe">Download the Windows installer</a>
+            <p class="cta-version" data-setup-version>Version: 0.4.23</p>
           </div>
         </div>
         <div class="hero-art">
@@ -49,10 +49,14 @@
 
       <section class="section" id="novidades">
         <div class="section-head">
-          <h2>What’s new in version 0.4.22</h2>
+          <h2>What’s new in version 0.4.23</h2>
         </div>
         <section class="panel">
           <ul>
+              <li>New Home screen in Companion for Android, highlighting the connection to the computer, the status of optional services, and network details.</li>
+              <li>Fixed errors that caused Companion for Android to crash when the system interrupted background services or prevented them from starting. After you restart the phone or update the app, Companion tries to resume only the services you turned on. If a service is interrupted or blocked, Companion notifies you. During the interruption, some events may not be recorded, and the absence of recorded events does not mean the device is safe.</li>
+              <li>After Companion is installed or updated from the computer, Desktop tries to open the app on the phone if Companion is still subject to battery optimization. The first time Companion opens after installation or after updating to this version, if Companion is still subject to battery optimization, Android asks only once for your confirmation to exempt Companion from battery optimization. This exemption is optional and is applied only if you confirm on the phone. It may increase battery consumption, and Android may still interrupt the services even with the exemption.</li>
+              <li>While the phone is connected to the computer, Companion will automatically refresh the displayed names of the phone's and the computer's Wi-Fi networks whenever there are changes.</li>
               <li>Fixed an error that prevented the Windows installer from saving the uninstall password. In previous versions, this error left incomplete data and blocked further attempts. After this failure, the installer allows the password to be set again only during a manual interactive installation, provided that only the incomplete data from this error remains and there are no indications of existing uninstall protection. Uninstall passwords that have already been saved are preserved.</li>
               <li>Fixed an error that stopped the installation of version 0.4.20 on some Windows computers, even when running as administrator, and displayed an incorrect warning that another uninstall protection operation was in progress.</li>
               <li>On the Windows page, you can turn on Monitor programs and Monitor the Windows Registry separately. DroidGuardian records when programs are installed, updated, or uninstalled and when the Windows Registry changes. Both options are turned off by default and are turned on only after you confirm. During monitoring, DroidGuardian only reads this information. In the installed version, the DroidGuardian Monitor service continues monitoring when the application is closed. You can also turn on Start with Windows, which opens DroidGuardian in the notification area when you sign in to Windows.</li>
@@ -111,7 +115,7 @@
           <h3 class="gallery-title">Android screens</h3>
           <div class="gallery-stage">
           <figure class="gallery-slide" data-caption="Android · Home">
-            <div class="frame-phone"><img src="screenshots/and-01-inicio.png" alt="Android · Home" /></div>
+            <div class="frame-phone"><img src="screenshots/and-01-inicio.png?v=0.4.23" alt="Android · Home" /></div>
           </figure>
           <figure class="gallery-slide" data-caption="Android · Protection">
             <div class="frame-phone"><img src="screenshots/and-02-protecao.png" alt="Android · Protection" /></div>

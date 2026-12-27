@@ -38,8 +38,8 @@
           </div>
           <p class="lead hero-note">Un indice mérite un examen et ne prouve pas que le téléphone ou l'ordinateur a été compromis. L'analyse reste sur cet ordinateur, sans root. DroidGuardian ne remplace pas un antivirus.</p>
           <div class="cta-row" data-setup-cta>
-            <a class="cta cta-primary" data-setup-link data-fallback-version="0.4.22" data-fallback-setup="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.22/DroidGuardian-0.4.22-setup.exe" href="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.22/DroidGuardian-0.4.22-setup.exe">Télécharger l'installateur Windows</a>
-            <p class="cta-version" data-setup-version>Version : 0.4.22</p>
+            <a class="cta cta-primary" data-setup-link data-fallback-version="0.4.23" data-fallback-setup="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.23/DroidGuardian-0.4.23-setup.exe" href="https://github.com/renatotuller/droidguardian-releases/releases/download/v0.4.23/DroidGuardian-0.4.23-setup.exe">Télécharger l'installateur Windows</a>
+            <p class="cta-version" data-setup-version>Version : 0.4.23</p>
           </div>
         </div>
         <div class="hero-art">
@@ -49,10 +49,14 @@
 
       <section class="section" id="novidades">
         <div class="section-head">
-          <h2>Nouveautés de la version 0.4.22</h2>
+          <h2>Nouveautés de la version 0.4.23</h2>
         </div>
         <section class="panel">
           <ul>
+              <li>Nouvel écran d'accueil du Companion pour Android, qui met en avant la connexion à l'ordinateur, l'état des services facultatifs et les détails du réseau.</li>
+              <li>Correction d'erreurs qui provoquaient la fermeture du Companion pour Android lorsque le système interrompait les services en arrière-plan ou les empêchait de démarrer. Après le redémarrage du téléphone ou la mise à jour de l'application, le Companion tente de reprendre uniquement les services que vous avez activés. Si un service est interrompu ou bloqué, le Companion vous en avertit. Pendant l'interruption, certains événements peuvent ne pas être enregistrés, et l'absence d'enregistrements ne signifie pas que l'appareil est sûr.</li>
+              <li>Après l'installation ou la mise à jour du Companion depuis l'ordinateur, Desktop tente d'ouvrir l'application sur le téléphone si le Companion est encore soumis à l'optimisation de la batterie. Lors de la première ouverture après l'installation ou la mise à jour vers cette version, si le Companion est encore soumis à l'optimisation de la batterie, Android vous demande une seule fois votre confirmation pour exempter le Companion de cette optimisation. Cette exemption est facultative et n'est appliquée que si vous la confirmez sur le téléphone. Elle peut augmenter la consommation de la batterie, et Android peut toujours interrompre les services même avec cette exemption.</li>
+              <li>Tant que le téléphone est connecté à l'ordinateur, le Companion mettra automatiquement à jour, à l'écran, les noms des réseaux Wi-Fi du téléphone et de l'ordinateur à chaque changement.</li>
               <li>Correction de l'erreur qui empêchait l'installateur Windows d'enregistrer le mot de passe de désinstallation. Dans les versions précédentes, cette erreur laissait des données incomplètes et bloquait les nouvelles tentatives. Après cet échec, l'installateur permet de définir à nouveau le mot de passe uniquement lors d'une installation manuelle interactive, à condition qu'il ne reste que les données incomplètes issues de cette erreur et qu'il n'y ait aucun indice d'une protection contre la désinstallation déjà installée. Les mots de passe de désinstallation déjà enregistrés sont conservés.</li>
               <li>Correction de l'erreur qui interrompait l'installation de la version 0.4.20 sur certains ordinateurs Windows, même en tant qu'administrateur, et affichait un avertissement incorrect indiquant qu'une autre opération de protection contre la désinstallation était en cours.</li>
               <li>Sur la page Windows, vous pouvez activer séparément les options Surveiller les programmes et Surveiller le Registre Windows. DroidGuardian consigne l'installation, la mise à jour ou la désinstallation de programmes, ainsi que les modifications du Registre Windows. Ces deux options sont désactivées par défaut et ne sont activées qu'après votre confirmation. Pendant la surveillance, DroidGuardian se contente de lire ces informations. Dans la version installée, le service DroidGuardian Monitor poursuit la surveillance lorsque l'application est fermée. Vous pouvez également activer l'option Démarrer avec Windows, qui ouvre DroidGuardian dans la zone de notification lorsque vous ouvrez votre session Windows.</li>
@@ -111,7 +115,7 @@
           <h3 class="gallery-title">Écrans Android</h3>
           <div class="gallery-stage">
           <figure class="gallery-slide" data-caption="Android · Accueil">
-            <div class="frame-phone"><img src="screenshots/and-01-inicio.png" alt="Android · Accueil" /></div>
+            <div class="frame-phone"><img src="screenshots/and-01-inicio.png?v=0.4.23" alt="Android · Accueil" /></div>
           </figure>
           <figure class="gallery-slide" data-caption="Android · Protection">
             <div class="frame-phone"><img src="screenshots/and-02-protecao.png" alt="Android · Protection" /></div>
